@@ -68,7 +68,7 @@
   </script>
   <!-- Styles -->
   <link rel="stylesheet" href="/static/css/project.css">
-  <link rel="stylesheet" href="/static/css/brand.css?v=3">
+  <link rel="stylesheet" href="/static/css/brand.css?v=4">
 
   {% include "partials/analytics.html" %}
 
@@ -124,6 +124,8 @@
       {% if has_privacy %}<a href="{{ privacy_url }}">{{ nav.privacy }}</a>{% endif %}
       {% if has_terms %}<a href="{{ terms_url }}">{{ nav.terms }}</a>{% endif %}
       {% if has_changelog %}<a href="{{ changelog_url }}">{{ nav.changelog }}</a>{% endif %}
+      {% if links.privacy and not has_privacy %}<a href="{{ links.privacy }}">{{ nav.privacy }}</a>{% endif %}
+      {% if links.terms and not has_terms %}<a href="{{ links.terms }}">{{ nav.terms }}</a>{% endif %}
       <a href="{{ other_page() }}" data-lang-switch>{{ other_lang_label }}</a>
     </div>
   </header>
@@ -145,12 +147,15 @@
         <a class="parent-brand" href="{{ home_url }}"><img src="/static/images/brand/symbol-teal.svg" alt="" width="22" height="26">{{ "A Subul Technology product" if lang == "en" else "أحد منتجات سُبُل التكنولوجيا" }}</a>
       </div>
 
-      {% if has_privacy or has_terms or has_changelog %}
+      {% if has_privacy or has_terms or has_changelog or links.privacy or links.terms %}
       <div class="footer-links">
         <h4>{{ nav.legal }}</h4>
         {% if has_privacy %}<a href="{{ privacy_url }}">{{ nav.privacy }}</a>{% endif %}
         {% if has_terms %}<a href="{{ terms_url }}">{{ nav.terms }}</a>{% endif %}
         {% if has_changelog %}<a href="{{ changelog_url }}">{{ nav.changelog }}</a>{% endif %}
+        {# Company-wide policy pages, for products without their own #}
+        {% if links.privacy and not has_privacy %}<a href="{{ links.privacy }}">{{ nav.privacy }}</a>{% endif %}
+        {% if links.terms and not has_terms %}<a href="{{ links.terms }}">{{ nav.terms }}</a>{% endif %}
       </div>
       {% endif %}
 

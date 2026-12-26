@@ -47,6 +47,10 @@
     "Android",
     "iOS"
   ],
+  "showcase": {
+    "layout": "logo",
+    "background": "#f4f5f7"
+  },
   "category": "business",
   "download_page": true,
   "featured": true,

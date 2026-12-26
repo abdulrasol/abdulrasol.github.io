@@ -43,9 +43,21 @@
     "Android",
     "iOS"
   ],
+  "showcase": {
+    "layout": "phones",
+    "background": "#d9e2f5",
+    "images_en": [
+      "/assets/meaad/screenshots/sc1.webp",
+      "/assets/meaad/screenshots/sc3.webp"
+    ],
+    "images_ar": [
+      "/assets/meaad/screenshots/sc0.webp",
+      "/assets/meaad/screenshots/sc9.webp"
+    ]
+  },
   "category": "business",
   "featured": true,
-  "order": 3,
+  "order": 4,
   "technologies": [
     "Flutter",
     "Dart",

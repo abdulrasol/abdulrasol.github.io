@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>Rufoof — Free inventory ledger on Google Sheets</title>
+  <meta name="description" content="A free, open-source inventory ledger in Arabic and English. Track materials, stock movements and counts, with your data kept in your own Google Sheets.">
+  <meta name="keywords" content="Rufoof, inventory ledger, warehouse management, stock count, Google Sheets inventory, open source inventory, Arabic inventory app, Iraq">
+  <meta name="author" content="Subul Technology">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1b7f74">
+
+  <!-- Google Search Console -->
+  <meta name="google-site-verification" content="rvBAu6HPtfV0ypH5plfLbjAOuoH7SMRunhDn9VS3CWg">
+
+  <!-- Canonical & Alternate Languages -->
+  <link rel="canonical" href="https://subultech.top/rufoof/">
+  <link rel="alternate" hreflang="en" href="https://subultech.top/rufoof/">
+  <link rel="alternate" hreflang="ar" href="https://subultech.top/ar/rufoof/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Rufoof — Free inventory ledger on Google Sheets">
+  <meta property="og:description" content="A free, open-source inventory ledger in Arabic and English. Track materials, stock movements and counts, with your data kept in your own Google Sheets.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://subultech.top/rufoof/">
+  <meta property="og:image" content="https://subultech.top/assets/rufoof/logo.png">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rufoof — Free inventory ledger on Google Sheets">
+  <meta name="twitter:description" content="A free, open-source inventory ledger in Arabic and English. Track materials, stock movements and counts, with your data kept in your own Google Sheets.">
+  <meta name="twitter:image" content="https://subultech.top/assets/rufoof/logo.png">
+
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/rufoof/logo.png">
+  <link rel="apple-touch-icon" href="/assets/rufoof/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Project Colors -->
+  <style>
+    :root {
+      --project-primary: #1b7f74;
+      --project-secondary: #183746;
+    }
+  </style>
+
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('portfolio_theme');
+      document.documentElement.dataset.theme = savedTheme === 'dark' || savedTheme === 'light'
+        ? savedTheme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch { /* System theme is applied by the main script. */ }
+  </script>
+  <!-- Styles -->
+  <link rel="stylesheet" href="/static/css/project.css">
+  <link rel="stylesheet" href="/static/css/brand.css?v=4">
+
+<script data-goatcounter="https://abdulrasol.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+  <!-- JSON-LD Structured Data (built in build-project.py: app, web app, organization, FAQ) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://subultech.top/#organization",
+      "name": "Subul Technology",
+      "url": "https://subultech.top/",
+      "logo": "https://subultech.top/logo.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://subultech.top/rufoof/#app",
+      "name": "Rufoof",
+      "alternateName": [
+        "رفوف"
+      ],
+      "description": "A free, open-source inventory ledger in Arabic and English. Track materials, stock movements and counts, with your data kept in your own Google Sheets.",
+      "url": "https://subultech.top/rufoof/",
+      "image": "https://subultech.top/assets/rufoof/logo.png",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": [
+        "ar",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://subultech.top/#organization"
+      },
+      "author": {
+        "@id": "https://subultech.top/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "sameAs": [
+        "https://rufoof.subultech.top/"
+      ],
+      "downloadUrl": "https://rufoof.subultech.top/",
+      "installUrl": "https://rufoof.subultech.top/",
+      "featureList": [
+        "Materials register",
+        "Stock in and stock out",
+        "Stock count",
+        "Low-stock warning",
+        "Import from Excel or CSV",
+        "Export and print",
+        "Custom fields",
+        "Computer and phone"
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Rufoof Web",
+      "url": "https://rufoof.subultech.top/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "isPartOf": {
+        "@id": "https://subultech.top/rufoof/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://subultech.top/rufoof/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Rufoof free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The free plan is meant for one ledger, and the code is open source under the MIT License. Paid plans with more ledgers may be added later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is my inventory stored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In a Google Sheets file in your own Google Drive. Rufoof can only reach files it created or that you chose for it, and the contents are not copied to SubulTech servers. A copy is also kept on your device for offline reading, and signing out clears it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I try it without signing in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Open Rufoof and choose the in-memory demo. Anything you change there disappears when you leave or reload."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work without internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can read the last copy saved on your device. Adding or changing records needs a connection."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-lang="en" class="product-site project-rufoof">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="project-header" id="project-header">
+    <div class="container header-inner">
+      <a href="/rufoof/" class="brand">
+        <img src="/assets/rufoof/logo.png" alt="Rufoof logo">
+        <span>Rufoof</span>
+      </a>
+
+      <a href="/" class="back-link desktop-back parent-brand">
+        <img src="/static/images/brand/symbol-teal.svg" alt="" width="24" height="28">
+        <i class="fas fa-arrow-left"></i>
+        By Subul Technology
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="/ar/rufoof/" class="lang-toggle" data-lang-switch aria-label="Switch to Arabic">
+          <i class="fas fa-globe"></i>
+          <span>العربية</span>
+        </a>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="/">← Back to Portfolio</a>
+      <a href="/rufoof/">Home</a>
+<a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="/privacy/">Privacy Policy</a><a href="/term/">Terms of Service</a>      <a href="/ar/rufoof/" data-lang-switch>العربية</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-orb hero-orb-primary"></div>
+    <div class="hero-orb hero-orb-secondary"></div>
+  </div>
+
+  <div class="container hero-content">
+    <div class="hero-text">
+      <div class="hero-badge reveal">Free and open source</div>
+
+      <img src="/assets/rufoof/logo.png" alt="Rufoof" class="hero-logo reveal">
+      <h1 class="hero-title reveal">Every item on your shelves, in one clear ledger</h1>
+      <p class="hero-subtitle reveal">Record what comes in, what goes out and what you counted. Rufoof works out the balance and keeps your data in a Google Sheets file that you own.</p>
+
+      <div class="hero-actions reveal">
+        <a href="https://rufoof.subultech.top/"
+           data-goatcounter-click="project-web-app-rufoof"
+           class="btn btn-primary"
+           target="_blank"
+           rel="noopener">
+          <i class="fas fa-globe"></i>
+          Open Rufoof
+        </a>
+        <a href="https://github.com/abdulrasol/rufoof"
+           data-goatcounter-click="project-github-rufoof"
+           class="btn btn-secondary"
+           target="_blank"
+           rel="noopener">
+          <i class="fab fa-github"></i>
+          View on GitHub
+        </a>
+      </div>
+
+      <div class="platforms reveal">
+        <span class="platform-badge">Web</span>
+      </div>
+
+
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="hero-desktop-stack">
+        <img class="hero-desktop-shot" src="/assets/rufoof/screenshots/en-materials.webp" alt="Rufoof screenshot" width="1600" height="1000">
+        <img class="hero-mobile-shot" src="/assets/rufoof/screenshots/en-mobile.webp" alt="" width="780" height="1620">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="section features" id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Features</span>
+      <h2 class="section-title">What you can do with Rufoof</h2>
+    </div>
+
+      <div class="feature-group reveal">
+<h3 class="feature-group-title">Daily warehouse work</h3>        <div class="features-grid">
+          <article class="feature-card">
+<h3>Materials register</h3><p>Keep the code, unit, category, location and minimum stock of every item, then search, filter and sort by any column.</p>          </article>
+          <article class="feature-card">
+<h3>Stock in and stock out</h3><p>Record each movement with its date, party and document number. Open an item to see its full history and the balance after each movement.</p>          </article>
+          <article class="feature-card">
+<h3>Stock count</h3><p>Enter the quantity you counted. Rufoof compares it with the latest balance and records the difference as an adjustment.</p>          </article>
+          <article class="feature-card">
+<h3>Low-stock warning</h3><p>Set a minimum for each item and see what needs attention on the overview page.</p>          </article>
+        </div>
+      </div>
+      <div class="feature-group reveal">
+<h3 class="feature-group-title">Your files, your way</h3>        <div class="features-grid">
+          <article class="feature-card">
+<h3>Import from Excel or CSV</h3><p>Match your columns, correct rows before saving, and skip codes that are already in the ledger.</p>          </article>
+          <article class="feature-card">
+<h3>Export and print</h3><p>Take the ledger out as Excel or CSV, print it, or save it as PDF from the browser.</p>          </article>
+          <article class="feature-card">
+<h3>Custom fields</h3><p>Add text, number or date fields to materials and movements, and choose which fields are required for materials.</p>          </article>
+          <article class="feature-card">
+<h3>Computer and phone</h3><p>Rufoof runs in the browser and can be added to your home screen. Without internet you can read the last saved copy.</p>          </article>
+        </div>
+      </div>
+  </div>
+</section>
+
+
+<section class="section screenshots-section" id="screenshots">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Preview</span>
+      <h2 class="section-title">Inside Rufoof</h2>
+<p class="section-subtitle">Sample data.</p>    </div>
+    <div class="desktop-shots">
+      <figure class="desktop-shot reveal">
+        <a href="/assets/rufoof/screenshots/en-materials.webp" target="_blank" rel="noopener">
+          <img src="/assets/rufoof/screenshots/en-materials.webp" alt="Materials register" width="1600" height="1000" loading="lazy">
+        </a>
+<figcaption>Materials register</figcaption>      </figure>
+      <figure class="desktop-shot reveal">
+        <a href="/assets/rufoof/screenshots/en-movements.webp" target="_blank" rel="noopener">
+          <img src="/assets/rufoof/screenshots/en-movements.webp" alt="Movement ledger" width="1600" height="1000" loading="lazy">
+        </a>
+<figcaption>Movement ledger</figcaption>      </figure>
+      <figure class="desktop-shot reveal">
+        <a href="/assets/rufoof/screenshots/en-overview.webp" target="_blank" rel="noopener">
+          <img src="/assets/rufoof/screenshots/en-overview.webp" alt="Overview" width="1600" height="1000" loading="lazy">
+        </a>
+<figcaption>Overview</figcaption>      </figure>
+      <figure class="desktop-shot reveal">
+        <a href="/assets/rufoof/screenshots/en-item.webp" target="_blank" rel="noopener">
+          <img src="/assets/rufoof/screenshots/en-item.webp" alt="Item history" width="1600" height="1000" loading="lazy">
+        </a>
+<figcaption>Item history</figcaption>      </figure>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="section faq-section" id="faq">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">FAQ</span>
+      <h2 class="section-title">Frequently asked questions</h2>
+    </div>
+
+    <div class="faq-grid">
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>Is Rufoof free?</span>
+        </h3>
+        <p class="faq-answer">Yes. The free plan is meant for one ledger, and the code is open source under the MIT License. Paid plans with more ledgers may be added later.</p>
+      </article>
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>Where is my inventory stored?</span>
+        </h3>
+        <p class="faq-answer">In a Google Sheets file in your own Google Drive. Rufoof can only reach files it created or that you chose for it, and the contents are not copied to SubulTech servers. A copy is also kept on your device for offline reading, and signing out clears it.</p>
+      </article>
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>Can I try it without signing in?</span>
+        </h3>
+        <p class="faq-answer">Yes. Open Rufoof and choose the in-memory demo. Anything you change there disappears when you leave or reload.</p>
+      </article>
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>Does it work without internet?</span>
+        </h3>
+        <p class="faq-answer">You can read the last copy saved on your device. Adding or changing records needs a connection.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section project-cta-section" id="project-cta">
+  <div class="container">
+    <div class="project-cta-card reveal">
+<span class="section-eyebrow">About Subul Technology</span><h2 class="section-title">Rufoof is made by Subul Technology</h2><p class="section-subtitle">We are a software company in Iraq that builds mobile apps, web platforms, business systems, AI and solar tools. Contact us if you need help with Rufoof or a similar system for your organization.</p>
+      <div class="hero-actions">
+        <a href="/" class="btn btn-primary">
+          <i class="fas fa-globe"></i>
+          Visit subultech.top
+        </a>
+        <a href="mailto:info@subultech.top" class="btn btn-secondary">
+          <i class="fas fa-envelope"></i>
+          Email us
+        </a>
+        <a href="https://wa.me/9647813639721?text=Hello%20Subul%20Technology%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20discuss%20a%20project%2C%20product%2C%20or%20partnership." class="btn btn-secondary" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp
+        </a>
+        <a href="/team/abdulrasol/" class="btn btn-secondary">
+          <i class="fas fa-user-tie"></i>
+          View Founder Profile
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="project-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/rufoof/" class="brand">
+          <img src="/assets/rufoof/logo.png" alt="Rufoof" width="36" height="36">
+          <span>Rufoof</span>
+        </a>
+        <p>A clearer view of your stock</p>
+        <a class="parent-brand" href="/"><img src="/static/images/brand/symbol-teal.svg" alt="" width="22" height="26">A Subul Technology product</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Legal</h4>
+<a href="/privacy/">Privacy Policy</a><a href="/term/">Terms of Service</a>      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <a href="mailto:info@subultech.top"><i class="fas fa-envelope"></i> info@subultech.top</a>
+        <a href="https://rufoof.subultech.top/" data-goatcounter-click="footer-web-app-rufoof" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Web app</a>
+        <a href="https://github.com/abdulrasol/rufoof" data-goatcounter-click="footer-github-rufoof" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Rufoof. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/9647813639721?text=Hello%20Subul%20Technology%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20discuss%20a%20project%2C%20product%2C%20or%20partnership."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener"
+     aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="/static/js/project.js"></script>
+</body>
+</html>

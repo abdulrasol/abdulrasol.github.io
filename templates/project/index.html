@@ -45,7 +45,7 @@
         {% if links.webApp %}
         <a href="{{ links.webApp }}"
            data-goatcounter-click="project-web-app-{{ id }}"
-           class="btn btn-secondary"
+           class="btn {{ 'btn-secondary' if links.googlePlay or links.appStore else 'btn-primary' }}"
            target="_blank"
            rel="noopener">
           <i class="fas fa-globe"></i>
@@ -94,15 +94,24 @@
       </div>
       {% endif %}
 
+      {% if screenshots.layout != 'desktop' %}
       <div class="hero-trust-line reveal">
         <span>{{ 'Built around real operating workflows' if lang == 'en' else 'مبني حول سير عمل تشغيلي حقيقي' }}</span>
         <span>{{ 'Bilingual-ready delivery' if lang == 'en' else 'تنفيذ جاهز للعربية والإنكليزية' }}</span>
         <span>{{ 'Direct product execution' if lang == 'en' else 'تنفيذ منتجي مباشر' }}</span>
       </div>
+      {% endif %}
     </div>
 
     <div class="hero-visual reveal">
-      {% if has_screenshots %}
+      {% if has_screenshots and screenshots.layout == 'desktop' %}
+      <div class="hero-desktop-stack">
+        <img class="hero-desktop-shot" src="{{ screenshots['items'][0] }}" alt="{{ brand.name }} screenshot" width="1600" height="1000">
+        {% if screenshots.mobile %}
+        <img class="hero-mobile-shot" src="{{ screenshots.mobile }}" alt="" width="780" height="1620">
+        {% endif %}
+      </div>
+      {% elif has_screenshots %}
       <div class="hero-device-stack">
         <div class="device device-back">
           <img src="{{ screenshots['items'][0] }}" alt="{{ brand.name }} screenshot">
@@ -276,7 +285,21 @@
     <div class="section-header reveal">
       <span class="section-eyebrow">{{ 'Preview' if lang == 'en' else 'استعراض' }}</span>
       <h2 class="section-title">{{ screenshots.title }}</h2>
+      {% if screenshots.note %}<p class="section-subtitle">{{ screenshots.note }}</p>{% endif %}
     </div>
+    {% if screenshots.layout == 'desktop' %}
+    <div class="desktop-shots">
+      {% for screenshot in screenshots['items'] %}
+      {% set caption = (screenshots.captions or [])[loop.index0] %}
+      <figure class="desktop-shot reveal">
+        <a href="{{ screenshot }}" target="_blank" rel="noopener">
+          <img src="{{ screenshot }}" alt="{{ caption or brand.name }}" width="1600" height="1000" loading="lazy">
+        </a>
+        {% if caption %}<figcaption>{{ caption }}</figcaption>{% endif %}
+      </figure>
+      {% endfor %}
+    </div>
+    {% else %}
     <div class="screenshots-scroll">
       {% for screenshot in screenshots['items'] %}
       <div class="screenshot-item reveal">
@@ -288,6 +311,7 @@
       </div>
       {% endfor %}
     </div>
+    {% endif %}
   </div>
 </section>
 {% endif %}
@@ -484,8 +508,14 @@
       {% if cta.subtitle %}<p class="section-subtitle">{{ cta.subtitle }}</p>{% endif %}
 
       <div class="hero-actions">
+        {% if cta.site_label %}
+        <a href="{{ home_url }}" class="btn btn-primary">
+          <i class="fas fa-globe"></i>
+          {{ cta.site_label }}
+        </a>
+        {% endif %}
         {% if links.support_email %}
-        <a href="mailto:{{ links.support_email }}" class="btn btn-primary">
+        <a href="mailto:{{ links.support_email }}" class="btn {{ 'btn-secondary' if cta.site_label else 'btn-primary' }}">
           <i class="fas fa-envelope"></i>
           {{ cta.primary_label or nav.contact_us }}
         </a>

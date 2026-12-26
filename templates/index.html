@@ -138,124 +138,71 @@
 </section>
 {% endif %}
 
-<!-- Projects Section -->
-<section class="section projects" id="projects">
+<!-- Products: products with "showcase" data get a large row, the rest go in the list below -->
+{% set showcased = projects.list | selectattr('showcase') | list %}
+{% set others = projects.list | rejectattr('showcase') | list %}
+{% macro store_links(project) %}
+  {% if project.links.webApp %}
+  <a href="{{ project.links.webApp }}" data-goatcounter-click="web-app-{{ project.id }}" target="_blank" rel="noopener">{{ 'Web app' if lang == 'en' else 'نسخة الويب' }}</a>
+  {% endif %}
+  {% if project.links.appStore %}
+  <a href="{{ project.links.appStore }}" data-goatcounter-click="app-store-{{ project.id }}" target="_blank" rel="noopener">App Store</a>
+  {% endif %}
+  {% if project.links.googlePlay %}
+  <a href="{{ project.links.googlePlay }}" data-goatcounter-click="google-play-{{ project.id }}" target="_blank" rel="noopener">Google Play</a>
+  {% endif %}
+  {% if project.links.github %}
+  <a href="{{ project.links.github }}" data-goatcounter-click="github-{{ project.id }}" target="_blank" rel="noopener">GitHub</a>
+  {% endif %}
+{% endmacro %}
+<section class="section work" id="projects">
   <div class="container">
     <div class="section-header">
-      <span class="section-label">{{ projects.title }}</span>
       <h2 class="section-title">{{ projects.title }}</h2>
       <p class="section-subtitle">{{ projects.subtitle }}</p>
     </div>
 
-    <div class="projects-toolbar">
-      <div class="project-filters" role="tablist" aria-label="Project filters">
-      <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
-        {{ projects.filter_all }}
-      </button>
-      <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">
-        {{ projects.filter_mobile }}
-      </button>
-      <button class="filter-btn" data-filter="business" role="tab" aria-selected="false">
-        {{ projects.filter_business }}
-      </button>
-      <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">
-        {{ projects.filter_ai }}
-      </button>
-      <button class="filter-btn" data-filter="solar" role="tab" aria-selected="false">
-        {{ projects.filter_solar | default('Solar' if lang == 'en' else 'طاقة شمسية') }}
-      </button>
+    {% for project in showcased %}
+    {% set page = link(project.links.page) ~ '?ref=portfolio' %}
+    <article class="work-item">
+      <a class="work-visual work-visual-{{ project.showcase.layout }}" href="{{ page }}" style="background-color: {{ project.showcase.background }}" tabindex="-1" aria-hidden="true">
+        {% if project.showcase.images %}
+          {% for image in project.showcase.images %}
+          <img src="{{ image }}" alt="" loading="lazy" decoding="async">
+          {% endfor %}
+        {% else %}
+          <img src="{{ project.image }}" alt="" width="512" height="512" loading="lazy" decoding="async">
+        {% endif %}
+      </a>
+      <div class="work-text">
+        <h3><a href="{{ page }}" data-goatcounter-click="portfolio-project-{{ project.id }}">{{ project.title }}</a></h3>
+        <p>{{ project.desc }}</p>
+        <p class="work-platforms">{{ project.platforms | join(lang == 'ar' and '، ' or ', ') }}</p>
+        <div class="work-links">
+          <a class="work-link-main" href="{{ page }}" data-goatcounter-click="portfolio-project-{{ project.id }}">{{ 'About ' ~ project.title if lang == 'en' else 'تفاصيل ' ~ project.title }}</a>
+          {{ store_links(project) }}
+        </div>
       </div>
-      <p class="projects-scroll-hint" aria-hidden="true">
-        <i class="fas fa-arrows-left-right"></i>
-        {{ 'Swipe or use the arrows to explore' if lang == 'en' else 'اسحب أو استخدم الأسهم لاستعراض المنتجات' }}
-      </p>
-      <button type="button" class="projects-autoplay-toggle" id="projects-autoplay-toggle" aria-pressed="false" aria-label="{{ 'Pause automatic movement' if lang == 'en' else 'إيقاف الحركة التلقائية' }}">
-        <i class="fas fa-pause" aria-hidden="true"></i>
-      </button>
-    </div>
+    </article>
+    {% endfor %}
 
-    <div class="projects-carousel" id="projects-carousel">
-      <button type="button" class="projects-carousel-button projects-carousel-button-prev" id="projects-prev" aria-label="{{ 'Previous products' if lang == 'en' else 'المنتجات السابقة' }}">
-        <i class="fas fa-chevron-{{ 'right' if lang == 'ar' else 'left' }}" aria-hidden="true"></i>
-      </button>
-      <div class="projects-grid" id="projects-track" tabindex="0" aria-label="{{ 'Scrollable products list' if lang == 'en' else 'قائمة المنتجات القابلة للتمرير' }}">
-      {% for project in projects.list %}
-      <article class="project-card" data-category="{{ project.category }}" data-categories="{{ project.category }}">
-        <div class="project-image">
-          <img src="{{ project.image }}" alt="{{ project.title }}" width="240" height="160" loading="lazy" decoding="async">
-          {% if project.featured %}
-          <span class="project-badge">{{ projects.featured_badge }}</span>
-          {% endif %}
+    {% if others %}
+    <h3 class="work-more-title">{{ 'More products' if lang == 'en' else 'منتجات أخرى' }}</h3>
+    <ul class="work-more">
+      {% for project in others %}
+      <li>
+        <img src="{{ project.image }}" alt="" width="56" height="56" loading="lazy" decoding="async">
+        <div class="work-more-text">
+          <h4><a href="{{ link(project.links.page) }}?ref=portfolio" data-goatcounter-click="portfolio-project-{{ project.id or loop.index }}">{{ project.title }}</a></h4>
+          <p>{{ project.desc }}</p>
         </div>
-        <div class="project-body">
-          <h3 class="project-title">{{ project.title }}</h3>
-          <p class="project-desc">{{ project.desc }}</p>
-          <div class="project-tech">
-            {% for tech in project.technologies %}
-            <span class="tech-tag">{{ tech }}</span>
-            {% endfor %}
-          </div>
-          <div class="project-links">
-            {% set project_id = project.id or project.title | lower | replace(' ', '-') %}
-            {% if project.links.page %}
-            <a href="{{ link(project.links.page) }}?ref=portfolio"
-               data-goatcounter-click="portfolio-project-{{ project_id }}"
-               class="project-link"
-               aria-label="View project">
-              <i class="fas fa-external-link-alt"></i>
-            </a>
-            {% endif %}
-            {% if project.links.download %}
-            {# Smart download page: App Store on iPhone/iPad, Google Play on Android, choice on computers #}
-            <a href="{{ link(project.links.download) }}"
-               data-goatcounter-click="download-{{ project_id }}"
-               class="project-link"
-               aria-label="{{ 'Download' if lang == 'en' else 'تحميل' }}">
-              <i class="fas fa-download"></i>
-            </a>
-            {% elif project.links.googlePlay %}
-            <a href="{{ project.links.googlePlay }}"
-               data-goatcounter-click="google-play-{{ project_id }}"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="Google Play">
-              <i class="fab fa-google-play"></i>
-            </a>
-            {% endif %}
-            {% if project.links.github %}
-            <a href="{{ project.links.github }}"
-               data-goatcounter-click="github-{{ project_id }}"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="GitHub">
-              <i class="fab fa-github"></i>
-            </a>
-            {% endif %}
-          </div>
-        </div>
-      </article>
+        <div class="work-links">{{ store_links(project) }}</div>
+      </li>
       {% endfor %}
-      </div>
-      <button type="button" class="projects-carousel-button projects-carousel-button-next" id="projects-next" aria-label="{{ 'Next products' if lang == 'en' else 'المنتجات التالية' }}">
-        <i class="fas fa-chevron-{{ 'left' if lang == 'ar' else 'right' }}" aria-hidden="true"></i>
-      </button>
-    </div>
-    <div class="projects-carousel-status" id="projects-carousel-status" aria-live="polite"></div>
-    <div class="projects-empty" id="projects-empty" hidden>
-      <h3>{{ projects.empty_title }}</h3>
-      <p>{{ projects.empty_text }}</p>
-      <a href="#contact" class="btn btn-secondary">
-        {{ 'Discuss a Similar Project' if lang == 'en' else 'ناقش مشروعاً مشابهاً' }}
-      </a>
-    </div>
-    <div class="projects-summary-actions">
-      <a href="#contact" class="btn btn-primary">
-        <i class="fas fa-paper-plane"></i>
-        {{ projects.discuss_cta }}
-      </a>
-    </div>
+    </ul>
+    {% endif %}
+
+    <p class="work-contact">{{ projects.discuss_cta }} <a href="#contact">{{ 'Talk to us' if lang == 'en' else 'تحدث معنا' }}</a></p>
   </div>
 </section>
 

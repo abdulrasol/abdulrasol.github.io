@@ -44,6 +44,7 @@ abdulrasol.github.io/
 │       ├── madarik.json
 │       ├── store-management.json
 │       ├── watt.json           ← Solar energy platform
+│       ├── rufoof.json         ← Inventory ledger on Google Sheets (web app)
 │       └── sweep.json          ← Mac developer cleaner (Rust/Tauri)
 ├── templates/
 │   ├── base.html               ← Shared layout (header, footer, analytics)
@@ -202,7 +203,10 @@ data/*.json  →  build.py  →  templates/*.html  →  *.html
 | Key | Effect |
 |-----|--------|
 | `links.appStore` / `links.googlePlay` / `links.webApp` | Store buttons, JSON-LD `sameAs`/`downloadUrl`/`installUrl`; the App Store id also adds the Safari `apple-itunes-app` banner |
-| `order` | Position in the homepage product list and `llms.txt` (1 = first). Projects without it follow: featured first, then by id. Current: watt 1, baytraq 2, meaad 3 |
+| `order` | Position in the homepage product list and `llms.txt` (1 = first). Projects without it follow: featured first, then by id. Current: watt 1, baytraq 2, rufoof 3, meaad 4 |
+| `showcase` | Gives the product a large row in the homepage products section (`templates/index.html`, `.work` styles in `brand.css`). See `watt.json` (phones), `rufoof.json` (desktop) and `baytraq.json` (logo only). Products without it go to the compact "More products" list |
+| `screenshots.layout: "desktop"` | Shows wide app screenshots in a grid instead of phone frames. Optional: `mobile_en/_ar` (small phone shot in the hero), `captions_en/_ar`, `note_en/_ar`; use `items_en/_ar` for per-language images |
+| `links.privacy` / `links.terms` | Footer links to the company-wide policy pages, for products without their own `privacy` / `terms` content |
 | `application_category` | schema.org category, e.g. `UtilitiesApplication` (default) |
 | `is_free: true` | Adds a free `Offer` to JSON-LD. Omit for paid products |
 | `download_page: true` | Generates `/<id>/download/` and `/ar/<id>/download/`: detects the device and redirects phones/tablets only (iPhone/iPad → App Store, Android → Google Play). Computers are not redirected: they see the buttons (web app highlighted) and choose. Bots are not redirected. `?stay=1` disables the redirect for testing. Template: `templates/project/download.html` |

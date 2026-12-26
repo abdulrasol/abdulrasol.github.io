@@ -1,0 +1,210 @@
+{
+  "id": "rufoof",
+  "site": {
+    "title_en": "Rufoof — Free inventory ledger on Google Sheets",
+    "title_ar": "رفوف — سجل مخزون مجاني على Google Sheets",
+    "description_en": "A free, open-source inventory ledger in Arabic and English. Track materials, stock movements and counts, with your data kept in your own Google Sheets.",
+    "description_ar": "سجل مخزون مجاني ومفتوح المصدر بالعربية والإنجليزية. تابع المواد والحركات والجرد، وتبقى بياناتك في ملف Google Sheets الخاص بك.",
+    "keywords_en": "Rufoof, inventory ledger, warehouse management, stock count, Google Sheets inventory, open source inventory, Arabic inventory app, Iraq",
+    "keywords_ar": "رفوف, سجل مخزون, إدارة مخازن, برنامج مخزن, جرد, وارد وصادر, مخزون Google Sheets, مفتوح المصدر, العراق"
+  },
+  "settings": {
+    "default_lang": "ar",
+    "default_theme": "light",
+    "primary_color": "#1b7f74",
+    "secondary_color": "#183746"
+  },
+  "brand": {
+    "name_en": "Rufoof",
+    "name_ar": "رفوف",
+    "tagline_en": "A clearer view of your stock",
+    "tagline_ar": "رؤية أوضح لمخزونك",
+    "logo": "/assets/rufoof/logo.png",
+    "banner": null,
+    "favicon": "/assets/rufoof/logo.png"
+  },
+  "links": {
+    "googlePlay": null,
+    "appStore": null,
+    "webApp": "https://rufoof.subultech.top/",
+    "github": "https://github.com/abdulrasol/rufoof",
+    "facebook": null,
+    "instagram": null,
+    "privacy": "/privacy/",
+    "terms": "/term/",
+    "support_email": "info@subultech.top"
+  },
+  "hero": {
+    "badge_en": "Free and open source",
+    "badge_ar": "مجاني ومفتوح المصدر",
+    "title_en": "Every item on your shelves, in one clear ledger",
+    "title_ar": "كل ما على رفوفك في سجل واحد واضح",
+    "subtitle_en": "Record what comes in, what goes out and what you counted. Rufoof works out the balance and keeps your data in a Google Sheets file that you own.",
+    "subtitle_ar": "سجّل الوارد والصادر والجرد، ورفوف يحسب الرصيد ويحفظ بياناتك في ملف Google Sheets تملكه أنت.",
+    "web_cta_en": "Open Rufoof",
+    "web_cta_ar": "افتح رفوف"
+  },
+  "platforms": ["Web"],
+  "showcase": {
+    "layout": "desktop",
+    "background": "#1d4350",
+    "images_en": [
+      "/assets/rufoof/screenshots/en-materials.webp"
+    ],
+    "images_ar": [
+      "/assets/rufoof/screenshots/ar-materials.webp"
+    ]
+  },
+  "category": "business",
+  "application_category": "BusinessApplication",
+  "is_free": true,
+  "featured": true,
+  "order": 3,
+  "technologies": ["React", "Google Sheets", "SubulTech Identity"],
+  "features": {
+    "label_en": "Features",
+    "label_ar": "المزايا",
+    "title_en": "What you can do with Rufoof",
+    "title_ar": "ماذا يقدّم لك رفوف",
+    "groups": [
+      {
+        "title_en": "Daily warehouse work",
+        "title_ar": "عمل المخزن اليومي",
+        "items": [
+          {
+            "title_en": "Materials register",
+            "title_ar": "سجل المواد",
+            "desc_en": "Keep the code, unit, category, location and minimum stock of every item, then search, filter and sort by any column.",
+            "desc_ar": "الرمز والوحدة والتصنيف والموقع والحد الأدنى لكل مادة، مع بحث وتصفية وفرز حسب أي عمود."
+          },
+          {
+            "title_en": "Stock in and stock out",
+            "title_ar": "الوارد والصادر",
+            "desc_en": "Record each movement with its date, party and document number. Open an item to see its full history and the balance after each movement.",
+            "desc_ar": "سجّل كل حركة بتاريخها والجهة ورقم المستند، وافتح أي مادة لترى سجل حركاتها والرصيد بعد كل حركة."
+          },
+          {
+            "title_en": "Stock count",
+            "title_ar": "الجرد",
+            "desc_en": "Enter the quantity you counted. Rufoof compares it with the latest balance and records the difference as an adjustment.",
+            "desc_ar": "أدخل العدد الفعلي، فيقارنه رفوف بآخر رصيد ويسجّل الفرق كتسوية."
+          },
+          {
+            "title_en": "Low-stock warning",
+            "title_ar": "تنبيه المخزون المنخفض",
+            "desc_en": "Set a minimum for each item and see what needs attention on the overview page.",
+            "desc_ar": "حدّد حداً أدنى لكل مادة، وشاهد ما يحتاج مراجعة في صفحة النظرة العامة."
+          }
+        ]
+      },
+      {
+        "title_en": "Your files, your way",
+        "title_ar": "ملفاتك بالطريقة التي تناسبك",
+        "items": [
+          {
+            "title_en": "Import from Excel or CSV",
+            "title_ar": "استيراد من Excel أو CSV",
+            "desc_en": "Match your columns, correct rows before saving, and skip codes that are already in the ledger.",
+            "desc_ar": "اربط أعمدة ملفك، وصحّح الصفوف قبل الحفظ، ويتجاوز رفوف الرموز الموجودة في السجل."
+          },
+          {
+            "title_en": "Export and print",
+            "title_ar": "تصدير وطباعة",
+            "desc_en": "Take the ledger out as Excel or CSV, print it, or save it as PDF from the browser.",
+            "desc_ar": "صدّر السجل إلى Excel أو CSV، أو اطبعه، أو احفظه PDF من المتصفح."
+          },
+          {
+            "title_en": "Custom fields",
+            "title_ar": "حقول مخصصة",
+            "desc_en": "Add text, number or date fields to materials and movements, and choose which fields are required for materials.",
+            "desc_ar": "أضف حقول نص أو رقم أو تاريخ للمواد والحركات، واختر الحقول المطلوبة للمواد."
+          },
+          {
+            "title_en": "Computer and phone",
+            "title_ar": "على الحاسوب والهاتف",
+            "desc_en": "Rufoof runs in the browser and can be added to your home screen. Without internet you can read the last saved copy.",
+            "desc_ar": "يعمل رفوف في المتصفح ويمكن إضافته إلى الشاشة الرئيسية. ومن دون إنترنت يمكنك قراءة آخر نسخة محفوظة."
+          }
+        ]
+      }
+    ]
+  },
+  "screenshots": {
+    "layout": "desktop",
+    "title_en": "Inside Rufoof",
+    "title_ar": "من داخل رفوف",
+    "note_en": "Sample data.",
+    "note_ar": "بيانات للعرض فقط.",
+    "mobile_en": "/assets/rufoof/screenshots/en-mobile.webp",
+    "mobile_ar": "/assets/rufoof/screenshots/ar-mobile.webp",
+    "captions_en": ["Materials register", "Movement ledger", "Overview", "Item history"],
+    "captions_ar": ["سجل المواد", "سجل الحركات", "نظرة عامة", "سجل حركات المادة"],
+    "items_en": [
+      "/assets/rufoof/screenshots/en-materials.webp",
+      "/assets/rufoof/screenshots/en-movements.webp",
+      "/assets/rufoof/screenshots/en-overview.webp",
+      "/assets/rufoof/screenshots/en-item.webp"
+    ],
+    "items_ar": [
+      "/assets/rufoof/screenshots/ar-materials.webp",
+      "/assets/rufoof/screenshots/ar-movements.webp",
+      "/assets/rufoof/screenshots/ar-overview.webp",
+      "/assets/rufoof/screenshots/ar-item.webp"
+    ]
+  },
+  "testimonials": null,
+  "privacy": null,
+  "terms": null,
+  "changelog": null,
+  "pricing": null,
+  "purchase_form": null,
+  "get_login": null,
+  "faq": {
+    "title_en": "Frequently asked questions",
+    "title_ar": "الأسئلة الشائعة",
+    "items": [
+      {
+        "question_en": "Is Rufoof free?",
+        "question_ar": "هل رفوف مجاني؟",
+        "answer_en": "Yes. The free plan is meant for one ledger, and the code is open source under the MIT License. Paid plans with more ledgers may be added later.",
+        "answer_ar": "نعم. الخطة المجانية مخصصة لسجل واحد، والكود مفتوح المصدر برخصة MIT. وقد تُضاف لاحقاً خطط مدفوعة لعدة سجلات."
+      },
+      {
+        "question_en": "Where is my inventory stored?",
+        "question_ar": "أين تُحفظ بيانات مخزوني؟",
+        "answer_en": "In a Google Sheets file in your own Google Drive. Rufoof can only reach files it created or that you chose for it, and the contents are not copied to SubulTech servers. A copy is also kept on your device for offline reading, and signing out clears it.",
+        "answer_ar": "في ملف Google Sheets داخل Google Drive الخاص بك. لا يصل رفوف إلا إلى الملفات التي أنشأها أو اخترتها له، ولا تُنسخ محتوياتها إلى خوادم SubulTech. وتُحفظ نسخة على جهازك للقراءة دون إنترنت، ويمسحها تسجيل الخروج."
+      },
+      {
+        "question_en": "Can I try it without signing in?",
+        "question_ar": "هل أستطيع تجربته دون تسجيل الدخول؟",
+        "answer_en": "Yes. Open Rufoof and choose the in-memory demo. Anything you change there disappears when you leave or reload.",
+        "answer_ar": "نعم. افتح رفوف واختر النسخة التجريبية المؤقتة. كل ما تغيّره فيها يختفي عند المغادرة أو إعادة التحميل."
+      },
+      {
+        "question_en": "Does it work without internet?",
+        "question_ar": "هل يعمل دون إنترنت؟",
+        "answer_en": "You can read the last copy saved on your device. Adding or changing records needs a connection.",
+        "answer_ar": "يمكنك قراءة آخر نسخة محفوظة على جهازك. أما الإضافة والتعديل فيحتاجان إلى اتصال."
+      }
+    ]
+  },
+  "sections": {
+    "cta_en": {
+      "label": "About Subul Technology",
+      "title": "Rufoof is made by Subul Technology",
+      "subtitle": "We are a software company in Iraq that builds mobile apps, web platforms, business systems, AI and solar tools. Contact us if you need help with Rufoof or a similar system for your organization.",
+      "site_label": "Visit subultech.top",
+      "primary_label": "Email us",
+      "secondary_label": "WhatsApp"
+    },
+    "cta_ar": {
+      "label": "عن سُبُل التكنولوجيا",
+      "title": "رفوف من تطوير سُبُل التكنولوجيا",
+      "subtitle": "شركة برمجيات في العراق تبني تطبيقات الموبايل ومنصات الويب وأنظمة الأعمال وحلول الذكاء الاصطناعي وأدوات الطاقة الشمسية. تواصل معنا إذا احتجت مساعدة في رفوف أو نظاماً مشابهاً لمؤسستك.",
+      "site_label": "زيارة subultech.top",
+      "primary_label": "راسلنا",
+      "secondary_label": "واتساب"
+    }
+  }
+}

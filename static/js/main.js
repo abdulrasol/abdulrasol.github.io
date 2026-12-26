@@ -3,7 +3,6 @@
  * - Theme toggle with safe persistence
  * - Mobile navigation with accessibility guards
  * - Scroll states and active section highlighting
- * - Project filtering with empty state handling
  * - Contact form submission
  * - Lightweight reveal effects
  */
@@ -24,14 +23,6 @@
     mobileNav: document.getElementById('mobile-nav'),
     backToTop: document.getElementById('back-to-top'),
     contactForm: document.getElementById('contact-form'),
-    projectCards: Array.from(document.querySelectorAll('.project-card')),
-    filterButtons: Array.from(document.querySelectorAll('.filter-btn')),
-    projectsEmpty: document.getElementById('projects-empty'),
-    projectsTrack: document.getElementById('projects-track'),
-    projectsPrev: document.getElementById('projects-prev'),
-    projectsNext: document.getElementById('projects-next'),
-    projectsStatus: document.getElementById('projects-carousel-status'),
-    projectsAutoplayToggle: document.getElementById('projects-autoplay-toggle'),
     navLinks: Array.from(document.querySelectorAll('.nav-link[data-nav-target]')),
     langSwitches: Array.from(document.querySelectorAll('[data-lang-switch]')),
   };
@@ -204,7 +195,7 @@
 
   function initReveal() {
     const revealElements = document.querySelectorAll(
-      '.section-header, .service-card, .skill-category, .project-card, .contact-card, .contact-proof-card, .stat-card, .team-card, .timeline-item, .invest-card'
+      '.section-header, .service-card, .skill-category, .contact-card, .contact-proof-card, .stat-card, .team-card, .timeline-item, .invest-card'
     );
 
     if (!revealElements.length || prefersReducedMotion.matches || !('IntersectionObserver' in window)) {
@@ -227,103 +218,6 @@
       element.classList.add('reveal');
       observer.observe(element);
     });
-  }
-
-  function updateProjectFilter(filter) {
-    let visibleCount = 0;
-
-    ui.projectCards.forEach((card) => {
-      const categories = (card.dataset.categories || card.dataset.category || '')
-        .split(/\s+/)
-        .filter(Boolean);
-      const matches = filter === 'all' || categories.includes(filter);
-      const shouldHide = !matches;
-      card.classList.toggle('hidden', shouldHide);
-      if (matches) visibleCount += 1;
-    });
-
-    if (ui.projectsEmpty) {
-      ui.projectsEmpty.hidden = visibleCount > 0;
-    }
-
-    if (ui.projectsStatus) {
-      const total = ui.projectCards.length;
-      ui.projectsStatus.textContent = filter === 'all'
-        ? `${visibleCount} / ${total}`
-        : `${visibleCount}`;
-    }
-  }
-
-  function initProjectFilters() {
-    if (!ui.filterButtons.length || !ui.projectCards.length) return;
-
-    ui.filterButtons.forEach((button) => {
-      button.addEventListener('click', () => {
-        const filter = button.dataset.filter || 'all';
-
-        ui.filterButtons.forEach((item) => {
-          item.classList.toggle('active', item === button);
-          item.setAttribute('aria-selected', String(item === button));
-          item.tabIndex = item === button ? 0 : -1;
-        });
-
-        updateProjectFilter(filter);
-      });
-    });
-
-    updateProjectFilter('all');
-    requestAnimationFrame(() => { ui.projectsTrack.scrollLeft = 0; });
-  }
-
-  function initProjectsCarousel() {
-    if (!ui.projectsTrack) return;
-
-    let autoPaused = prefersReducedMotion.matches;
-    let interactionPaused = false;
-    let timer = null;
-    const isRtl = () => document.documentElement.dir === 'rtl';
-    const cards = () => ui.projectCards.filter((card) => !card.classList.contains('hidden'));
-    const moveTo = (card) => card?.scrollIntoView({ behavior: prefersReducedMotion.matches ? 'auto' : 'smooth', block: 'nearest', inline: 'start' });
-    const scroll = (direction) => {
-      const visible = cards();
-      if (!visible.length) return;
-      const current = visible.reduce((best, card, index) => {
-        const distance = Math.abs(card.getBoundingClientRect().left - ui.projectsTrack.getBoundingClientRect().left);
-        return distance < best.distance ? { index, distance } : best;
-      }, { index: 0, distance: Infinity }).index;
-      const next = (current + direction + visible.length) % visible.length;
-      moveTo(visible[next]);
-    };
-
-    const updateToggle = () => {
-      const paused = autoPaused || interactionPaused;
-      ui.projectsAutoplayToggle?.setAttribute('aria-pressed', String(autoPaused));
-      if (ui.projectsAutoplayToggle) {
-        ui.projectsAutoplayToggle.innerHTML = `<i class="fas fa-${autoPaused ? 'play' : 'pause'}" aria-hidden="true"></i>`;
-        ui.projectsAutoplayToggle.setAttribute('aria-label', autoPaused ? (isRtl() ? 'تشغيل الحركة التلقائية' : 'Resume automatic movement') : (isRtl() ? 'إيقاف الحركة التلقائية' : 'Pause automatic movement'));
-      }
-      if (paused || prefersReducedMotion.matches) clearInterval(timer);
-      else if (!timer) timer = setInterval(() => scroll(1), 4800);
-    };
-    const setInteractionPaused = (value) => { interactionPaused = value; updateToggle(); };
-    ui.projectsAutoplayToggle?.addEventListener('click', () => { autoPaused = !autoPaused; updateToggle(); });
-    ui.projectsTrack.closest('.projects-carousel')?.addEventListener('mouseenter', () => setInteractionPaused(true));
-    ui.projectsTrack.closest('.projects-carousel')?.addEventListener('mouseleave', () => setInteractionPaused(false));
-    ui.projectsTrack.closest('.projects-carousel')?.addEventListener('focusin', () => setInteractionPaused(true));
-    ui.projectsTrack.closest('.projects-carousel')?.addEventListener('focusout', (event) => { if (!event.currentTarget.contains(event.relatedTarget)) setInteractionPaused(false); });
-
-    ui.projectsPrev?.addEventListener('click', () => scroll(-1));
-    ui.projectsNext?.addEventListener('click', () => scroll(1));
-    ui.projectsTrack.addEventListener('keydown', (event) => {
-      if (!['ArrowLeft', 'ArrowRight', 'PageUp', 'PageDown'].includes(event.key)) return;
-      event.preventDefault();
-      if (event.key === 'PageUp') return scroll(-1);
-      if (event.key === 'PageDown') return scroll(1);
-      const next = isRtl() ? event.key === 'ArrowLeft' : event.key === 'ArrowRight';
-      scroll(next ? 1 : -1);
-    });
-    ui.projectsTrack.scrollLeft = 0;
-    updateToggle();
   }
 
   function initSmoothScroll() {
@@ -473,8 +367,6 @@
     initScrollState();
     initSectionTracking();
     initReveal();
-    initProjectFilters();
-    initProjectsCarousel();
     initSmoothScroll();
     initLanguagePreference();
     initContactForm();

@@ -56,9 +56,9 @@
     } catch { /* System theme is applied by the main script. */ }
   </script>
   <!-- Styles -->
-  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="/static/css/style.css?v=2">
   <link rel="stylesheet" href="/static/css/additional.css">
-  <link rel="stylesheet" href="/static/css/brand.css?v=2">
+  <link rel="stylesheet" href="/static/css/brand.css?v=4">
 
 <script data-goatcounter="https://abdulrasol.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -121,12 +121,12 @@
         "position": 1,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Rufoof Inventory Ledger",
-          "description": "A bilingual inventory ledger for materials, stock movements, counts, custom fields, and Google Sheets workbooks.",
+          "name": "Watt",
+          "description": "Watt sizes your solar system from your real location using PVGIS and NASA climate data, designs PV layouts, and connects you to a solar store and company quotations.",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Web, Android, iOS",
-          "url": "https://rafuf-2au.pages.dev",
-          "image": "https://subultech.top/assets/rufoof/logo.svg"
+          "url": "https://subultech.top/watt/",
+          "image": "https://subultech.top/assets/watt/logo.png"
         }
       },      {
         "@type": "ListItem",
@@ -145,6 +145,18 @@
         "position": 3,
         "item": {
           "@type": "SoftwareApplication",
+          "name": "Rufoof",
+          "description": "A free, open-source inventory ledger in Arabic and English. Track materials, stock movements and counts, with your data kept in your own Google Sheets.",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web, Android, iOS",
+          "url": "https://subultech.top/rufoof/",
+          "image": "https://subultech.top/assets/rufoof/logo.png"
+        }
+      },      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "SoftwareApplication",
           "name": "MEAAD",
           "description": "A simple app for managing customers, installments, recurring payments, and subscriptions — locally first, with optional cloud features.",
           "applicationCategory": "BusinessApplication",
@@ -154,7 +166,7 @@
         }
       },      {
         "@type": "ListItem",
-        "position": 4,
+        "position": 5,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MeterLog",
@@ -163,18 +175,6 @@
           "operatingSystem": "Web, Android, iOS",
           "url": "https://subultech.top/meterlog/",
           "image": "https://subultech.top/assets/meter_log/logo.png"
-        }
-      },      {
-        "@type": "ListItem",
-        "position": 5,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "Watt",
-          "description": "Watt sizes your solar system from your real location using PVGIS and NASA climate data, designs PV layouts, and connects you to a solar store and company quotations.",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web, Android, iOS",
-          "url": "https://subultech.top/watt/",
-          "image": "https://subultech.top/assets/watt/logo.png"
         }
       },      {
         "@type": "ListItem",
@@ -455,343 +455,124 @@ aria-current="page">Home</a>
   </div>
 </section>
 
-<!-- Projects Section -->
-<section class="section projects" id="projects">
+<!-- Products: products with "showcase" data get a large row, the rest go in the list below -->
+<section class="section work" id="projects">
   <div class="container">
     <div class="section-header">
-      <span class="section-label">Our Products</span>
       <h2 class="section-title">Our Products</h2>
       <p class="section-subtitle">Selected products that show how we turn operational problems into usable software.</p>
     </div>
 
-    <div class="projects-toolbar">
-      <div class="project-filters" role="tablist" aria-label="Project filters">
-      <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
-        All
-      </button>
-      <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">
-        Mobile
-      </button>
-      <button class="filter-btn" data-filter="business" role="tab" aria-selected="false">
-        Operations
-      </button>
-      <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">
-        AI &amp; Tools
-      </button>
-      <button class="filter-btn" data-filter="solar" role="tab" aria-selected="false">
-        Solar
-      </button>
-      </div>
-      <p class="projects-scroll-hint" aria-hidden="true">
-        <i class="fas fa-arrows-left-right"></i>
-        Swipe or use the arrows to explore
-      </p>
-      <button type="button" class="projects-autoplay-toggle" id="projects-autoplay-toggle" aria-pressed="false" aria-label="Pause automatic movement">
-        <i class="fas fa-pause" aria-hidden="true"></i>
-      </button>
-    </div>
+    <article class="work-item">
+      <a class="work-visual work-visual-phones" href="/watt/?ref=portfolio" style="background-color: #d5e6dc" tabindex="-1" aria-hidden="true">
+          <img src="/assets/watt/showcase/en-home.webp" alt="" loading="lazy" decoding="async">
+          <img src="/assets/watt/showcase/en-calculator.webp" alt="" loading="lazy" decoding="async">
+      </a>
+      <div class="work-text">
+        <h3><a href="/watt/?ref=portfolio" data-goatcounter-click="portfolio-project-watt">Watt</a></h3>
+        <p>Watt sizes your solar system from your real location using PVGIS and NASA climate data, designs PV layouts, and connects you to a solar store and company quotations.</p>
+        <p class="work-platforms">Android, iOS</p>
+        <div class="work-links">
+          <a class="work-link-main" href="/watt/?ref=portfolio" data-goatcounter-click="portfolio-project-watt">About Watt</a>
+            <a href="https://watt.subultech.top/" data-goatcounter-click="web-app-watt" target="_blank" rel="noopener">Web app</a>
+  <a href="https://apps.apple.com/us/app/watt-solar-system-calculator/id6820459639" data-goatcounter-click="app-store-watt" target="_blank" rel="noopener">App Store</a>
+  <a href="https://play.google.com/store/apps/details?id=io.github.abdulrasol.watt" data-goatcounter-click="google-play-watt" target="_blank" rel="noopener">Google Play</a>
 
-    <div class="projects-carousel" id="projects-carousel">
-      <button type="button" class="projects-carousel-button projects-carousel-button-prev" id="projects-prev" aria-label="Previous products">
-        <i class="fas fa-chevron-left" aria-hidden="true"></i>
-      </button>
-      <div class="projects-grid" id="projects-track" tabindex="0" aria-label="Scrollable products list">
-      <article class="project-card" data-category="business ai" data-categories="business ai">
-        <div class="project-image">
-          <img src="/assets/rufoof/logo.svg" alt="Rufoof Inventory Ledger" width="240" height="160" loading="lazy" decoding="async">
-          <span class="project-badge">Featured</span>
         </div>
-        <div class="project-body">
-          <h3 class="project-title">Rufoof Inventory Ledger</h3>
-          <p class="project-desc">A bilingual inventory ledger for materials, stock movements, counts, custom fields, and Google Sheets workbooks.</p>
-          <div class="project-tech">
-            <span class="tech-tag">React</span>
-            <span class="tech-tag">Google Sheets</span>
-            <span class="tech-tag">SubulTech Identity</span>
-          </div>
-          <div class="project-links">
-            <a href="https://rafuf-2au.pages.dev?ref=portfolio"
-               data-goatcounter-click="portfolio-project-rufoof"
-               class="project-link"
-               aria-label="View project">
-              <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="https://github.com/abdulrasol/rufoof"
-               data-goatcounter-click="github-rufoof"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="GitHub">
-              <i class="fab fa-github"></i>
-            </a>
-          </div>
-        </div>
-      </article>
-      <article class="project-card" data-category="business" data-categories="business">
-        <div class="project-image">
-          <img src="/assets/baytraq/logo.png" alt="Baytraq" width="240" height="160" loading="lazy" decoding="async">
-          <span class="project-badge">Featured</span>
-        </div>
-        <div class="project-body">
-          <h3 class="project-title">Baytraq</h3>
-          <p class="project-desc">Manage sales, inventory, invoices, customer and supplier accounts and expenses in one app, with LAN or cloud device linking.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Dart</span>
-            <span class="tech-tag">SQLite (Drift)</span>
-            <span class="tech-tag">Firebase</span>
-          </div>
-          <div class="project-links">
-            <a href="/baytraq/?ref=portfolio"
-               data-goatcounter-click="portfolio-project-baytraq"
-               class="project-link"
-               aria-label="View project">
-              <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="/baytraq/download/"
-               data-goatcounter-click="download-baytraq"
-               class="project-link"
-               aria-label="Download">
-              <i class="fas fa-download"></i>
-            </a>
-            <a href="https://github.com/abdulrasol/baytraq_sales_manager"
-               data-goatcounter-click="github-baytraq"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="GitHub">
-              <i class="fab fa-github"></i>
-            </a>
-          </div>
-        </div>
-      </article>
-      <article class="project-card" data-category="business" data-categories="business">
-        <div class="project-image">
-          <img src="/assets/meaad/logo.png" alt="MEAAD" width="240" height="160" loading="lazy" decoding="async">
-          <span class="project-badge">Featured</span>
-        </div>
-        <div class="project-body">
-          <h3 class="project-title">MEAAD</h3>
-          <p class="project-desc">A simple app for managing customers, installments, recurring payments, and subscriptions — locally first, with optional cloud features.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Dart</span>
-            <span class="tech-tag">Hive</span>
-            <span class="tech-tag">Firebase</span>
-            <span class="tech-tag">Apps Script</span>
-          </div>
-          <div class="project-links">
-            <a href="/meaad/?ref=portfolio"
-               data-goatcounter-click="portfolio-project-meaad"
-               class="project-link"
-               aria-label="View project">
-              <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=io.github.abdulrasol.meaad"
-               data-goatcounter-click="google-play-meaad"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="Google Play">
-              <i class="fab fa-google-play"></i>
-            </a>
-          </div>
-        </div>
-      </article>
-      <article class="project-card" data-category="ai" data-categories="ai">
-        <div class="project-image">
-          <img src="/assets/meter_log/logo.png" alt="MeterLog" width="240" height="160" loading="lazy" decoding="async">
-          <span class="project-badge">Featured</span>
-        </div>
-        <div class="project-body">
-          <h3 class="project-title">MeterLog</h3>
-          <p class="project-desc">AI-powered multimeter reader with OCR recognition, scheduled capture, and professional Excel/CSV export. Works 100% offline.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Dart</span>
-            <span class="tech-tag">AI/OCR</span>
-            <span class="tech-tag">Isar</span>
-          </div>
-          <div class="project-links">
-            <a href="/meterlog/?ref=portfolio"
-               data-goatcounter-click="portfolio-project-meterlog"
-               class="project-link"
-               aria-label="View project">
-              <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=io.github.abdulrasol.meter_log"
-               data-goatcounter-click="google-play-meterlog"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="Google Play">
-              <i class="fab fa-google-play"></i>
-            </a>
-          </div>
-        </div>
-      </article>
-      <article class="project-card" data-category="solar" data-categories="solar">
-        <div class="project-image">
-          <img src="/assets/watt/logo.png" alt="Watt" width="240" height="160" loading="lazy" decoding="async">
-          <span class="project-badge">Featured</span>
-        </div>
-        <div class="project-body">
-          <h3 class="project-title">Watt</h3>
-          <p class="project-desc">Watt sizes your solar system from your real location using PVGIS and NASA climate data, designs PV layouts, and connects you to a solar store and company quotations.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Dart</span>
-            <span class="tech-tag">Firebase</span>
-            <span class="tech-tag">Riverpod</span>
-            <span class="tech-tag">PVGIS</span>
-            <span class="tech-tag">NASA POWER</span>
-            <span class="tech-tag">Open-Meteo</span>
-          </div>
-          <div class="project-links">
-            <a href="/watt/?ref=portfolio"
-               data-goatcounter-click="portfolio-project-watt"
-               class="project-link"
-               aria-label="View project">
-              <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="/watt/download/"
-               data-goatcounter-click="download-watt"
-               class="project-link"
-               aria-label="Download">
-              <i class="fas fa-download"></i>
-            </a>
-          </div>
-        </div>
-      </article>
-      <article class="project-card" data-category="mobile" data-categories="mobile">
-        <div class="project-image">
-          <img src="/assets/madarik/logo.png" alt="Madarik" width="240" height="160" loading="lazy" decoding="async">
-        </div>
-        <div class="project-body">
-          <h3 class="project-title">Madarik</h3>
-          <p class="project-desc">An engaging educational quiz game to test and expand your knowledge in Islamic history, science, geography, and more.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Dart</span>
-            <span class="tech-tag">Riverpod</span>
-            <span class="tech-tag">Hive</span>
-          </div>
-          <div class="project-links">
-            <a href="/madarik/?ref=portfolio"
-               data-goatcounter-click="portfolio-project-madarik"
-               class="project-link"
-               aria-label="View project">
-              <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=io.github.abdulrasol.madarik"
-               data-goatcounter-click="google-play-madarik"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="Google Play">
-              <i class="fab fa-google-play"></i>
-            </a>
-            <a href="https://github.com/abdulrasol/madarik_knowledge_jounrny"
-               data-goatcounter-click="github-madarik"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="GitHub">
-              <i class="fab fa-github"></i>
-            </a>
-          </div>
-        </div>
-      </article>
-      <article class="project-card" data-category="business" data-categories="business">
-        <div class="project-image">
-          <img src="/assets/store_mangement/logo.png" alt="Store Management" width="240" height="160" loading="lazy" decoding="async">
-        </div>
-        <div class="project-body">
-          <h3 class="project-title">Store Management</h3>
-          <p class="project-desc">Your all-in-one solution for effortless store management. Track inventory, manage invoices, analyze sales, and stay connected with customers and suppliers.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Dart</span>
-            <span class="tech-tag">GetX</span>
-            <span class="tech-tag">ObjectBox</span>
-          </div>
-          <div class="project-links">
-            <a href="/store-management/?ref=portfolio"
-               data-goatcounter-click="portfolio-project-store-management"
-               class="project-link"
-               aria-label="View project">
-              <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=io.github.abdulrasol.store_mangment"
-               data-goatcounter-click="google-play-store-management"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="Google Play">
-              <i class="fab fa-google-play"></i>
-            </a>
-            <a href="https://github.com/abdulrasol/store_management"
-               data-goatcounter-click="github-store-management"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="GitHub">
-              <i class="fab fa-github"></i>
-            </a>
-          </div>
-        </div>
-      </article>
-      <article class="project-card" data-category="developer_tools" data-categories="developer_tools">
-        <div class="project-image">
-          <img src="/assets/sweep/logo.png" alt="SWEEP" width="240" height="160" loading="lazy" decoding="async">
-        </div>
-        <div class="project-body">
-          <h3 class="project-title">SWEEP</h3>
-          <p class="project-desc">High-performance Mac cleaning utility for developers. Built with Rust, Tauri v2, and React. Automatically finds and removes hidden development artifacts to reclaim disk space.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Rust</span>
-            <span class="tech-tag">Tauri</span>
-            <span class="tech-tag">React</span>
-            <span class="tech-tag">TypeScript</span>
-            <span class="tech-tag">Tailwind CSS</span>
-          </div>
-          <div class="project-links">
-            <a href="/sweep/?ref=portfolio"
-               data-goatcounter-click="portfolio-project-sweep"
-               class="project-link"
-               aria-label="View project">
-              <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="https://github.com/abdulrasol/sweep"
-               data-goatcounter-click="github-sweep"
-               class="project-link"
-               target="_blank"
-               rel="noopener"
-               aria-label="GitHub">
-              <i class="fab fa-github"></i>
-            </a>
-          </div>
-        </div>
-      </article>
       </div>
-      <button type="button" class="projects-carousel-button projects-carousel-button-next" id="projects-next" aria-label="Next products">
-        <i class="fas fa-chevron-right" aria-hidden="true"></i>
-      </button>
-    </div>
-    <div class="projects-carousel-status" id="projects-carousel-status" aria-live="polite"></div>
-    <div class="projects-empty" id="projects-empty" hidden>
-      <h3>No products match this filter yet.</h3>
-      <p>Try another category or contact us if you want a similar system built for your business.</p>
-      <a href="#contact" class="btn btn-secondary">
-        Discuss a Similar Project
+    </article>
+    <article class="work-item">
+      <a class="work-visual work-visual-logo" href="/baytraq/?ref=portfolio" style="background-color: #f4f5f7" tabindex="-1" aria-hidden="true">
+          <img src="/assets/baytraq/logo.png" alt="" width="512" height="512" loading="lazy" decoding="async">
       </a>
-    </div>
-    <div class="projects-summary-actions">
-      <a href="#contact" class="btn btn-primary">
-        <i class="fas fa-paper-plane"></i>
-        Need a similar system?
+      <div class="work-text">
+        <h3><a href="/baytraq/?ref=portfolio" data-goatcounter-click="portfolio-project-baytraq">Baytraq</a></h3>
+        <p>Manage sales, inventory, invoices, customer and supplier accounts and expenses in one app, with LAN or cloud device linking.</p>
+        <p class="work-platforms">Windows, macOS, Linux, Android, iOS</p>
+        <div class="work-links">
+          <a class="work-link-main" href="/baytraq/?ref=portfolio" data-goatcounter-click="portfolio-project-baytraq">About Baytraq</a>
+            <a href="https://play.google.com/store/apps/details?id=io.github.abdulrasol.baytraqsalesmanager" data-goatcounter-click="google-play-baytraq" target="_blank" rel="noopener">Google Play</a>
+  <a href="https://github.com/abdulrasol/baytraq_sales_manager" data-goatcounter-click="github-baytraq" target="_blank" rel="noopener">GitHub</a>
+
+        </div>
+      </div>
+    </article>
+    <article class="work-item">
+      <a class="work-visual work-visual-desktop" href="/rufoof/?ref=portfolio" style="background-color: #1d4350" tabindex="-1" aria-hidden="true">
+          <img src="/assets/rufoof/screenshots/en-materials.webp" alt="" loading="lazy" decoding="async">
       </a>
-    </div>
+      <div class="work-text">
+        <h3><a href="/rufoof/?ref=portfolio" data-goatcounter-click="portfolio-project-rufoof">Rufoof</a></h3>
+        <p>A free, open-source inventory ledger in Arabic and English. Track materials, stock movements and counts, with your data kept in your own Google Sheets.</p>
+        <p class="work-platforms">Web</p>
+        <div class="work-links">
+          <a class="work-link-main" href="/rufoof/?ref=portfolio" data-goatcounter-click="portfolio-project-rufoof">About Rufoof</a>
+            <a href="https://rufoof.subultech.top/" data-goatcounter-click="web-app-rufoof" target="_blank" rel="noopener">Web app</a>
+  <a href="https://github.com/abdulrasol/rufoof" data-goatcounter-click="github-rufoof" target="_blank" rel="noopener">GitHub</a>
+
+        </div>
+      </div>
+    </article>
+    <article class="work-item">
+      <a class="work-visual work-visual-phones" href="/meaad/?ref=portfolio" style="background-color: #d9e2f5" tabindex="-1" aria-hidden="true">
+          <img src="/assets/meaad/screenshots/sc1.webp" alt="" loading="lazy" decoding="async">
+          <img src="/assets/meaad/screenshots/sc3.webp" alt="" loading="lazy" decoding="async">
+      </a>
+      <div class="work-text">
+        <h3><a href="/meaad/?ref=portfolio" data-goatcounter-click="portfolio-project-meaad">MEAAD</a></h3>
+        <p>A simple app for managing customers, installments, recurring payments, and subscriptions — locally first, with optional cloud features.</p>
+        <p class="work-platforms">Android, iOS</p>
+        <div class="work-links">
+          <a class="work-link-main" href="/meaad/?ref=portfolio" data-goatcounter-click="portfolio-project-meaad">About MEAAD</a>
+            <a href="https://play.google.com/store/apps/details?id=io.github.abdulrasol.meaad" data-goatcounter-click="google-play-meaad" target="_blank" rel="noopener">Google Play</a>
+
+        </div>
+      </div>
+    </article>
+
+    <h3 class="work-more-title">More products</h3>
+    <ul class="work-more">
+      <li>
+        <img src="/assets/meter_log/logo.png" alt="" width="56" height="56" loading="lazy" decoding="async">
+        <div class="work-more-text">
+          <h4><a href="/meterlog/?ref=portfolio" data-goatcounter-click="portfolio-project-meterlog">MeterLog</a></h4>
+          <p>AI-powered multimeter reader with OCR recognition, scheduled capture, and professional Excel/CSV export. Works 100% offline.</p>
+        </div>
+        <div class="work-links">  <a href="https://play.google.com/store/apps/details?id=io.github.abdulrasol.meter_log" data-goatcounter-click="google-play-meterlog" target="_blank" rel="noopener">Google Play</a>
+</div>
+      </li>
+      <li>
+        <img src="/assets/madarik/logo.png" alt="" width="56" height="56" loading="lazy" decoding="async">
+        <div class="work-more-text">
+          <h4><a href="/madarik/?ref=portfolio" data-goatcounter-click="portfolio-project-madarik">Madarik</a></h4>
+          <p>An engaging educational quiz game to test and expand your knowledge in Islamic history, science, geography, and more.</p>
+        </div>
+        <div class="work-links">  <a href="https://play.google.com/store/apps/details?id=io.github.abdulrasol.madarik" data-goatcounter-click="google-play-madarik" target="_blank" rel="noopener">Google Play</a>
+  <a href="https://github.com/abdulrasol/madarik_knowledge_jounrny" data-goatcounter-click="github-madarik" target="_blank" rel="noopener">GitHub</a>
+</div>
+      </li>
+      <li>
+        <img src="/assets/store_mangement/logo.png" alt="" width="56" height="56" loading="lazy" decoding="async">
+        <div class="work-more-text">
+          <h4><a href="/store-management/?ref=portfolio" data-goatcounter-click="portfolio-project-store-management">Store Management</a></h4>
+          <p>Your all-in-one solution for effortless store management. Track inventory, manage invoices, analyze sales, and stay connected with customers and suppliers.</p>
+        </div>
+        <div class="work-links">  <a href="https://play.google.com/store/apps/details?id=io.github.abdulrasol.store_mangment" data-goatcounter-click="google-play-store-management" target="_blank" rel="noopener">Google Play</a>
+  <a href="https://github.com/abdulrasol/store_management" data-goatcounter-click="github-store-management" target="_blank" rel="noopener">GitHub</a>
+</div>
+      </li>
+      <li>
+        <img src="/assets/sweep/logo.png" alt="" width="56" height="56" loading="lazy" decoding="async">
+        <div class="work-more-text">
+          <h4><a href="/sweep/?ref=portfolio" data-goatcounter-click="portfolio-project-sweep">SWEEP</a></h4>
+          <p>High-performance Mac cleaning utility for developers. Built with Rust, Tauri v2, and React. Automatically finds and removes hidden development artifacts to reclaim disk space.</p>
+        </div>
+        <div class="work-links">  <a href="https://github.com/abdulrasol/sweep" data-goatcounter-click="github-sweep" target="_blank" rel="noopener">GitHub</a>
+</div>
+      </li>
+    </ul>
+
+    <p class="work-contact">Need a similar system? <a href="#contact">Talk to us</a></p>
   </div>
 </section>
 
@@ -1053,6 +834,6 @@ aria-current="page">Home</a>
   -->
 
   <!-- Scripts -->
-  <script src="/static/js/main.js"></script>
+  <script src="/static/js/main.js?v=2"></script>
 </body>
 </html>
