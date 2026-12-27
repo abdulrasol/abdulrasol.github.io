@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>Suwar — Private AI photo gallery</title>
+  <meta name="description" content="A photo gallery that groups your photos by the people in them, finds objects and spots duplicates. The scanning happens on your phone and your photos are not uploaded.">
+  <meta name="keywords" content="Suwar, private photo gallery, offline AI gallery, face grouping, find photos by person, duplicate photo finder, Android gallery app, Arabic gallery app">
+  <meta name="author" content="Subul Technology">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#d13a22">
+
+  <!-- Google Search Console -->
+  <meta name="google-site-verification" content="rvBAu6HPtfV0ypH5plfLbjAOuoH7SMRunhDn9VS3CWg">
+
+  <!-- Canonical & Alternate Languages -->
+  <link rel="canonical" href="https://subultech.top/suwar/">
+  <link rel="alternate" hreflang="en" href="https://subultech.top/suwar/">
+  <link rel="alternate" hreflang="ar" href="https://subultech.top/ar/suwar/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Suwar — Private AI photo gallery">
+  <meta property="og:description" content="A photo gallery that groups your photos by the people in them, finds objects and spots duplicates. The scanning happens on your phone and your photos are not uploaded.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://subultech.top/suwar/">
+  <meta property="og:image" content="https://subultech.top/assets/suwar/logo.png">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Suwar — Private AI photo gallery">
+  <meta name="twitter:description" content="A photo gallery that groups your photos by the people in them, finds objects and spots duplicates. The scanning happens on your phone and your photos are not uploaded.">
+  <meta name="twitter:image" content="https://subultech.top/assets/suwar/logo.png">
+
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/suwar/logo.png">
+  <link rel="apple-touch-icon" href="/assets/suwar/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Project Colors -->
+  <style>
+    :root {
+      --project-primary: #d13a22;
+      --project-secondary: #3b2a52;
+    }
+  </style>
+
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('portfolio_theme');
+      document.documentElement.dataset.theme = savedTheme === 'dark' || savedTheme === 'light'
+        ? savedTheme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch { /* System theme is applied by the main script. */ }
+  </script>
+  <!-- Styles -->
+  <link rel="stylesheet" href="/static/css/project.css">
+  <link rel="stylesheet" href="/static/css/brand.css?v=4">
+
+<script data-goatcounter="https://abdulrasol.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+  <!-- JSON-LD Structured Data (built in build-project.py: app, web app, organization, FAQ) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://subultech.top/#organization",
+      "name": "Subul Technology",
+      "url": "https://subultech.top/",
+      "logo": "https://subultech.top/logo.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://subultech.top/suwar/#app",
+      "name": "Suwar",
+      "alternateName": [
+        "صور"
+      ],
+      "description": "A photo gallery that groups your photos by the people in them, finds objects and spots duplicates. The scanning happens on your phone and your photos are not uploaded.",
+      "url": "https://subultech.top/suwar/",
+      "image": "https://subultech.top/assets/suwar/logo.png",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "ar",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://subultech.top/#organization"
+      },
+      "author": {
+        "@id": "https://subultech.top/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "downloadUrl": "https://github.com/abdulrasol/suwar/releases/latest",
+      "featureList": [
+        "Photos grouped by person",
+        "Precise search",
+        "Objects shown on the photo",
+        "Hide a face",
+        "Duplicates and similar shots",
+        "Move to an external drive",
+        "Leave folders out",
+        "Map, details and statistics",
+        "Scanning on the phone",
+        "Share without hidden details",
+        "App lock",
+        "Take your people with you"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://subultech.top/suwar/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are my photos uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Photos, faces and names stay on your phone. If you turn the map on, the map servers see which area you are looking at, but not your photos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install it on Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Suwar is not on Google Play yet. Open the download page and choose suwar-VERSION.apk. Older 32-bit phones need the file that ends in -old-phones.apk. Android will ask you to allow installing from your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an iPhone version?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is in development and not in the App Store yet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages does it support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fourteen languages, including Arabic and English. The app follows your phone’s language, or you can choose one in Settings."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-lang="en" class="product-site project-suwar">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="project-header" id="project-header">
+    <div class="container header-inner">
+      <a href="/suwar/" class="brand">
+        <img src="/assets/suwar/logo.png" alt="Suwar logo">
+        <span>Suwar</span>
+      </a>
+
+      <a href="/" class="back-link desktop-back parent-brand">
+        <img src="/static/images/brand/symbol-teal.svg" alt="" width="24" height="28">
+        <i class="fas fa-arrow-left"></i>
+        By Subul Technology
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="/ar/suwar/" class="lang-toggle" data-lang-switch aria-label="Switch to Arabic">
+          <i class="fas fa-globe"></i>
+          <span>العربية</span>
+        </a>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="/">← Back to Portfolio</a>
+      <a href="/suwar/">Home</a>
+<a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="/privacy/">Privacy Policy</a><a href="/term/">Terms of Service</a>      <a href="/ar/suwar/" data-lang-switch>العربية</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-orb hero-orb-primary"></div>
+    <div class="hero-orb hero-orb-secondary"></div>
+  </div>
+
+  <div class="container hero-content">
+    <div class="hero-text">
+      <div class="hero-badge reveal">Free, no account, no ads</div>
+
+      <img src="/assets/suwar/logo.png" alt="Suwar" class="hero-logo reveal">
+      <h1 class="hero-title reveal">Find any photo by who is in it</h1>
+      <p class="hero-subtitle reveal">Suwar scans your photos on the phone itself. It groups them by person, recognises objects and finds copies you can delete, without uploading anything.</p>
+
+      <div class="hero-actions reveal">
+        <a href="https://github.com/abdulrasol/suwar/releases/latest"
+           data-goatcounter-click="project-android-download-suwar"
+           class="btn btn-primary"
+           target="_blank"
+           rel="noopener">
+          <i class="fab fa-android"></i>
+          Download for Android
+        </a>
+      </div>
+
+      <div class="platforms reveal">
+        <span class="platform-badge">Android</span>
+      </div>
+
+
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="hero-device-stack">
+        <div class="device device-back">
+          <img src="/assets/suwar/screenshots/en-photos.webp" alt="Suwar screenshot">
+        </div>
+        <div class="device device-front">
+          <img src="/assets/suwar/screenshots/en-people.webp" alt="Suwar screenshot">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="section features" id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Features</span>
+      <h2 class="section-title">What you can do with Suwar</h2>
+    </div>
+
+      <div class="feature-group reveal">
+<h3 class="feature-group-title">People and search</h3>        <div class="features-grid">
+          <article class="feature-card">
+<h3>Photos grouped by person</h3><p>Suwar finds the faces and puts each person’s photos together. You add the name, choose the cover, and merge or correct faces.</p>          </article>
+          <article class="feature-card">
+<h3>Precise search</h3><p>Look for one person, several people together, only this person, or photos with nobody in them. Filter by object, or by camera, screenshots and downloads.</p>          </article>
+          <article class="feature-card">
+<h3>Objects shown on the photo</h3><p>Tap a detected object to see where it is. If the app got it wrong, rename or remove it.</p>          </article>
+          <article class="feature-card">
+<h3>Hide a face</h3><p>Strangers in the background do not need a profile. Hide them and they leave the people page.</p>          </article>
+        </div>
+      </div>
+      <div class="feature-group reveal">
+<h3 class="feature-group-title">A tidy library</h3>        <div class="features-grid">
+          <article class="feature-card">
+<h3>Duplicates and similar shots</h3><p>See repeated photos and near-identical shots side by side, then delete the ones you do not want.</p>          </article>
+          <article class="feature-card">
+<h3>Move to an external drive</h3><p>Move the photos you choose to a USB drive. Each copy is checked before the original is deleted from the phone.</p>          </article>
+          <article class="feature-card">
+<h3>Leave folders out</h3><p>Turn off any folder. Its photos stay on the phone, but Suwar does not show or scan them.</p>          </article>
+          <article class="feature-card">
+<h3>Map, details and statistics</h3><p>See where photos were taken, the camera and lens used, and what your library contains.</p>          </article>
+        </div>
+      </div>
+      <div class="feature-group reveal">
+<h3 class="feature-group-title">Private by design</h3>        <div class="features-grid">
+          <article class="feature-card">
+<h3>Scanning on the phone</h3><p>The AI models come inside the app. Only the map uses the internet, and it stays off until you turn it on.</p>          </article>
+          <article class="feature-card">
+<h3>Share without hidden details</h3><p>Suwar removes the place, time and device details from a photo when you share it, unless you choose to keep them.</p>          </article>
+          <article class="feature-card">
+<h3>App lock</h3><p>Open Suwar with your fingerprint, face or phone code.</p>          </article>
+          <article class="feature-card">
+<h3>Take your people with you</h3><p>Save names and faces in a file locked with your password, then merge it on another phone.</p>          </article>
+        </div>
+      </div>
+  </div>
+</section>
+
+
+<section class="section screenshots-section" id="screenshots">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Preview</span>
+      <h2 class="section-title">Inside Suwar</h2>
+<p class="section-subtitle">Sample photos and names.</p>    </div>
+    <div class="screenshots-scroll">
+      <div class="screenshot-item reveal">
+        <div class="phone-frame">
+          <div class="phone-content">
+            <img src="/assets/suwar/screenshots/en-photos.webp" alt="Suwar screenshot" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="screenshot-item reveal">
+        <div class="phone-frame">
+          <div class="phone-content">
+            <img src="/assets/suwar/screenshots/en-people.webp" alt="Suwar screenshot" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="screenshot-item reveal">
+        <div class="phone-frame">
+          <div class="phone-content">
+            <img src="/assets/suwar/screenshots/en-search.webp" alt="Suwar screenshot" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="screenshot-item reveal">
+        <div class="phone-frame">
+          <div class="phone-content">
+            <img src="/assets/suwar/screenshots/en-faces.webp" alt="Suwar screenshot" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="screenshot-item reveal">
+        <div class="phone-frame">
+          <div class="phone-content">
+            <img src="/assets/suwar/screenshots/en-info.webp" alt="Suwar screenshot" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="section faq-section" id="faq">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">FAQ</span>
+      <h2 class="section-title">Frequently asked questions</h2>
+    </div>
+
+    <div class="faq-grid">
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>Are my photos uploaded anywhere?</span>
+        </h3>
+        <p class="faq-answer">No. Photos, faces and names stay on your phone. If you turn the map on, the map servers see which area you are looking at, but not your photos.</p>
+      </article>
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>How do I install it on Android?</span>
+        </h3>
+        <p class="faq-answer">Suwar is not on Google Play yet. Open the download page and choose suwar-VERSION.apk. Older 32-bit phones need the file that ends in -old-phones.apk. Android will ask you to allow installing from your browser.</p>
+      </article>
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>Is there an iPhone version?</span>
+        </h3>
+        <p class="faq-answer">It is in development and not in the App Store yet.</p>
+      </article>
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>Which languages does it support?</span>
+        </h3>
+        <p class="faq-answer">Fourteen languages, including Arabic and English. The app follows your phone’s language, or you can choose one in Settings.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section project-cta-section" id="project-cta">
+  <div class="container">
+    <div class="project-cta-card reveal">
+<span class="section-eyebrow">About Subul Technology</span><h2 class="section-title">Suwar is made by Subul Technology</h2><p class="section-subtitle">We are a software company in Iraq that builds mobile apps, web platforms, business systems, AI and solar tools. Write to us with questions or ideas for Suwar.</p>
+      <div class="hero-actions">
+        <a href="/" class="btn btn-primary">
+          <i class="fas fa-globe"></i>
+          Visit subultech.top
+        </a>
+        <a href="mailto:info@subultech.top" class="btn btn-secondary">
+          <i class="fas fa-envelope"></i>
+          Email us
+        </a>
+        <a href="https://wa.me/9647813639721?text=Hello%20Subul%20Technology%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20discuss%20a%20project%2C%20product%2C%20or%20partnership." class="btn btn-secondary" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp
+        </a>
+        <a href="/team/abdulrasol/" class="btn btn-secondary">
+          <i class="fas fa-user-tie"></i>
+          View Founder Profile
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="project-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/suwar/" class="brand">
+          <img src="/assets/suwar/logo.png" alt="Suwar" width="36" height="36">
+          <span>Suwar</span>
+        </a>
+        <p>Your photos, found by who is in them</p>
+        <a class="parent-brand" href="/"><img src="/static/images/brand/symbol-teal.svg" alt="" width="22" height="26">A Subul Technology product</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Legal</h4>
+<a href="/privacy/">Privacy Policy</a><a href="/term/">Terms of Service</a>      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <a href="mailto:info@subultech.top"><i class="fas fa-envelope"></i> info@subultech.top</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Suwar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/9647813639721?text=Hello%20Subul%20Technology%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20discuss%20a%20project%2C%20product%2C%20or%20partnership."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener"
+     aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="/static/js/project.js"></script>
+</body>
+</html>

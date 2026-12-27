@@ -229,6 +229,11 @@ input, textarea, select { border-radius: 6px; }
 }
 .product-site.project-meaad .feature-icon { color: var(--meaad-teal); }
 .product-site.project-meaad .section-eyebrow { color: var(--meaad-teal); }
+/* The phones are positioned absolutely, so without a width the stack collapses to nothing. */
+.product-site .hero-device-stack { width: 100%; }
+@media (min-width: 901px) { .product-site .device { width: 230px; } }
+/* Suwar is about photos: show its screens at full brightness. */
+.product-site.project-suwar .screenshot-item { filter: none; }
 /* Products whose screenshots are wide app screens ("layout": "desktop" in the project JSON). */
 .hero-desktop-stack { position: relative; width: 100%; padding-bottom: 56px; }
 .hero-desktop-shot { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border); box-shadow: var(--shadow-lg); }

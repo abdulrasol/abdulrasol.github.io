@@ -32,6 +32,16 @@
           {{ hero.cta or ('Google Play' if lang == 'en' else 'متجر جوجل بلاي') }}
         </a>
         {% endif %}
+        {% if links.androidDownload %}
+        <a href="{{ links.androidDownload }}"
+           data-goatcounter-click="project-android-download-{{ id }}"
+           class="btn btn-primary"
+           target="_blank"
+           rel="noopener">
+          <i class="fab fa-android"></i>
+          {{ 'Download for Android' if lang == 'en' else 'تنزيل لأجهزة أندرويد' }}
+        </a>
+        {% endif %}
         {% if links.appStore %}
         <a href="{{ links.appStore }}"
            data-goatcounter-click="project-app-store-{{ id }}"
@@ -94,7 +104,7 @@
       </div>
       {% endif %}
 
-      {% if screenshots.layout != 'desktop' %}
+      {% if screenshots.layout != 'desktop' and hero.trust_line != false %}
       <div class="hero-trust-line reveal">
         <span>{{ 'Built around real operating workflows' if lang == 'en' else 'مبني حول سير عمل تشغيلي حقيقي' }}</span>
         <span>{{ 'Bilingual-ready delivery' if lang == 'en' else 'تنفيذ جاهز للعربية والإنكليزية' }}</span>

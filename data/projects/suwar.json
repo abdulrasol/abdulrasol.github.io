@@ -1,0 +1,245 @@
+{
+  "id": "suwar",
+  "site": {
+    "title_en": "Suwar — Private AI photo gallery",
+    "title_ar": "صور — معرض صور خاص يعمل بالذكاء الاصطناعي",
+    "description_en": "A photo gallery that groups your photos by the people in them, finds objects and spots duplicates. The scanning happens on your phone and your photos are not uploaded.",
+    "description_ar": "معرض يجمع صورك حسب الأشخاص، ويتعرف على الأشياء، ويجد الصور المكررة. الفحص يتم داخل هاتفك ولا تُرفع صورك إلى أي مكان.",
+    "keywords_en": "Suwar, private photo gallery, offline AI gallery, face grouping, find photos by person, duplicate photo finder, Android gallery app, Arabic gallery app",
+    "keywords_ar": "صور, معرض صور, معرض صور خاص, تجميع الصور حسب الأشخاص, البحث في الصور, حذف الصور المكررة, معرض بدون إنترنت, تطبيق أندرويد"
+  },
+  "settings": {
+    "default_lang": "ar",
+    "default_theme": "light",
+    "primary_color": "#d13a22",
+    "secondary_color": "#3b2a52"
+  },
+  "brand": {
+    "name_en": "Suwar",
+    "name_ar": "صور",
+    "tagline_en": "Your photos, found by who is in them",
+    "tagline_ar": "صورك، مرتّبة حسب من فيها",
+    "logo": "/assets/suwar/logo.png",
+    "banner": null,
+    "favicon": "/assets/suwar/logo.png"
+  },
+  "links": {
+    "googlePlay": null,
+    "appStore": null,
+    "webApp": null,
+    "androidDownload": "https://github.com/abdulrasol/suwar/releases/latest",
+    "github": null,
+    "facebook": null,
+    "instagram": null,
+    "privacy": "/privacy/",
+    "terms": "/term/",
+    "support_email": "info@subultech.top"
+  },
+  "hero": {
+    "badge_en": "Free, no account, no ads",
+    "badge_ar": "مجاني، بلا حساب ولا إعلانات",
+    "title_en": "Find any photo by who is in it",
+    "title_ar": "جِد أي صورة حسب من فيها",
+    "subtitle_en": "Suwar scans your photos on the phone itself. It groups them by person, recognises objects and finds copies you can delete, without uploading anything.",
+    "subtitle_ar": "يفحص تطبيق صور صورك داخل الهاتف نفسه، فيجمعها حسب الأشخاص، ويتعرف على الأشياء، ويجد النسخ التي يمكنك حذفها، دون رفع أي شيء.",
+    "trust_line": false
+  },
+  "platforms": [
+    "Android"
+  ],
+  "showcase": {
+    "layout": "phones",
+    "background": "#3b2a52",
+    "images_en": [
+      "/assets/suwar/screenshots/en-photos.webp",
+      "/assets/suwar/screenshots/en-people.webp"
+    ],
+    "images_ar": [
+      "/assets/suwar/screenshots/ar-photos.webp",
+      "/assets/suwar/screenshots/ar-people.webp"
+    ]
+  },
+  "category": "mobile",
+  "application_category": "MultimediaApplication",
+  "is_free": true,
+  "featured": true,
+  "order": 5,
+  "technologies": [
+    "Flutter",
+    "ONNX Runtime",
+    "On-device AI"
+  ],
+  "features": {
+    "label_en": "Features",
+    "label_ar": "المزايا",
+    "title_en": "What you can do with Suwar",
+    "title_ar": "ماذا يقدّم لك تطبيق صور",
+    "groups": [
+      {
+        "title_en": "People and search",
+        "title_ar": "الأشخاص والبحث",
+        "items": [
+          {
+            "title_en": "Photos grouped by person",
+            "title_ar": "صور كل شخص معاً",
+            "desc_en": "Suwar finds the faces and puts each person’s photos together. You add the name, choose the cover, and merge or correct faces.",
+            "desc_ar": "يجد التطبيق الوجوه ويجمع صور كل شخص معاً. أنت تضيف الاسم، وتختار الصورة الرئيسية، وتدمج الوجوه أو تصحّحها."
+          },
+          {
+            "title_en": "Precise search",
+            "title_ar": "بحث دقيق",
+            "desc_en": "Look for one person, several people together, only this person, or photos with nobody in them. Filter by object, or by camera, screenshots and downloads.",
+            "desc_ar": "ابحث عن شخص، أو عدة أشخاص معاً، أو هذا الشخص وحده، أو صور بلا أشخاص. وصفِّ حسب الأشياء، أو حسب الكاميرا ولقطات الشاشة والتنزيلات."
+          },
+          {
+            "title_en": "Objects shown on the photo",
+            "title_ar": "الأشياء محددة على الصورة",
+            "desc_en": "Tap a detected object to see where it is. If the app got it wrong, rename or remove it.",
+            "desc_ar": "اضغط على أي شيء تعرّف عليه التطبيق لترى مكانه في الصورة. وإن أخطأ، غيّر اسمه أو احذفه."
+          },
+          {
+            "title_en": "Hide a face",
+            "title_ar": "إخفاء وجه",
+            "desc_en": "Strangers in the background do not need a profile. Hide them and they leave the people page.",
+            "desc_ar": "لا حاجة لملف لكل عابر ظهر في صورتك. أخفِه فيختفي من صفحة الأشخاص."
+          }
+        ]
+      },
+      {
+        "title_en": "A tidy library",
+        "title_ar": "مكتبة مرتّبة",
+        "items": [
+          {
+            "title_en": "Duplicates and similar shots",
+            "title_ar": "المكرر والمتشابه",
+            "desc_en": "See repeated photos and near-identical shots side by side, then delete the ones you do not want.",
+            "desc_ar": "شاهد الصور المكررة واللقطات المتقاربة جنباً إلى جنب، ثم احذف ما لا تريده."
+          },
+          {
+            "title_en": "Move to an external drive",
+            "title_ar": "النقل إلى قرص خارجي",
+            "desc_en": "Move the photos you choose to a USB drive. Each copy is checked before the original is deleted from the phone.",
+            "desc_ar": "انقل الصور التي تختارها إلى قرص USB. تُفحص كل نسخة قبل حذف الأصل من الهاتف."
+          },
+          {
+            "title_en": "Leave folders out",
+            "title_ar": "استثناء مجلدات",
+            "desc_en": "Turn off any folder. Its photos stay on the phone, but Suwar does not show or scan them.",
+            "desc_ar": "أطفئ أي مجلد، فتبقى صوره في هاتفك دون أن تظهر في التطبيق أو تُفحص."
+          },
+          {
+            "title_en": "Map, details and statistics",
+            "title_ar": "الخريطة والتفاصيل والإحصاءات",
+            "desc_en": "See where photos were taken, the camera and lens used, and what your library contains.",
+            "desc_ar": "اعرف أين التُقطت الصور، وبأي كاميرا وعدسة، وماذا تحتوي مكتبتك."
+          }
+        ]
+      },
+      {
+        "title_en": "Private by design",
+        "title_ar": "الخصوصية أولاً",
+        "items": [
+          {
+            "title_en": "Scanning on the phone",
+            "title_ar": "الفحص داخل الهاتف",
+            "desc_en": "The AI models come inside the app. Only the map uses the internet, and it stays off until you turn it on.",
+            "desc_ar": "نماذج الذكاء الاصطناعي موجودة داخل التطبيق. الخريطة وحدها تستخدم الإنترنت، وتبقى مغلقة حتى تشغّلها."
+          },
+          {
+            "title_en": "Share without hidden details",
+            "title_ar": "مشاركة بلا بيانات مخفية",
+            "desc_en": "Suwar removes the place, time and device details from a photo when you share it, unless you choose to keep them.",
+            "desc_ar": "عند المشاركة يزيل التطبيق الموقع والوقت وبيانات الجهاز من الصورة، إلا إذا اخترت إبقاءها."
+          },
+          {
+            "title_en": "App lock",
+            "title_ar": "قفل التطبيق",
+            "desc_en": "Open Suwar with your fingerprint, face or phone code.",
+            "desc_ar": "افتح التطبيق ببصمتك أو وجهك أو رمز الهاتف."
+          },
+          {
+            "title_en": "Take your people with you",
+            "title_ar": "انقل الأشخاص إلى هاتفك الآخر",
+            "desc_en": "Save names and faces in a file locked with your password, then merge it on another phone.",
+            "desc_ar": "احفظ الأسماء والوجوه في ملف مقفول بكلمة مرورك، ثم ادمجه على هاتف آخر."
+          }
+        ]
+      }
+    ]
+  },
+  "screenshots": {
+    "title_en": "Inside Suwar",
+    "title_ar": "من داخل تطبيق صور",
+    "note_en": "Sample photos and names.",
+    "note_ar": "صور وأسماء للعرض فقط.",
+    "items_en": [
+      "/assets/suwar/screenshots/en-photos.webp",
+      "/assets/suwar/screenshots/en-people.webp",
+      "/assets/suwar/screenshots/en-search.webp",
+      "/assets/suwar/screenshots/en-faces.webp",
+      "/assets/suwar/screenshots/en-info.webp"
+    ],
+    "items_ar": [
+      "/assets/suwar/screenshots/ar-photos.webp",
+      "/assets/suwar/screenshots/ar-people.webp",
+      "/assets/suwar/screenshots/ar-search.webp",
+      "/assets/suwar/screenshots/ar-faces.webp",
+      "/assets/suwar/screenshots/ar-info.webp"
+    ]
+  },
+  "testimonials": null,
+  "privacy": null,
+  "terms": null,
+  "changelog": null,
+  "pricing": null,
+  "purchase_form": null,
+  "get_login": null,
+  "faq": {
+    "title_en": "Frequently asked questions",
+    "title_ar": "الأسئلة الشائعة",
+    "items": [
+      {
+        "question_en": "Are my photos uploaded anywhere?",
+        "question_ar": "هل تُرفع صوري إلى أي مكان؟",
+        "answer_en": "No. Photos, faces and names stay on your phone. If you turn the map on, the map servers see which area you are looking at, but not your photos.",
+        "answer_ar": "لا. الصور والوجوه والأسماء تبقى في هاتفك. وإذا شغّلت الخريطة، تعرف خوادم الخرائط المنطقة التي تنظر إليها، لا صورك."
+      },
+      {
+        "question_en": "How do I install it on Android?",
+        "question_ar": "كيف أثبّته على الأندرويد؟",
+        "answer_en": "Suwar is not on Google Play yet. Open the download page and choose suwar-VERSION.apk. Older 32-bit phones need the file that ends in -old-phones.apk. Android will ask you to allow installing from your browser.",
+        "answer_ar": "التطبيق غير متوفر على Google Play حالياً. افتح صفحة التنزيل واختر الملف suwar-VERSION.apk. الهواتف القديمة 32 بت تحتاج الملف المنتهي بـ -old-phones.apk. وسيطلب منك أندرويد السماح بالتثبيت من المتصفح."
+      },
+      {
+        "question_en": "Is there an iPhone version?",
+        "question_ar": "هل توجد نسخة للآيفون؟",
+        "answer_en": "It is in development and not in the App Store yet.",
+        "answer_ar": "هي قيد التطوير، وليست على App Store بعد."
+      },
+      {
+        "question_en": "Which languages does it support?",
+        "question_ar": "ما اللغات التي يدعمها؟",
+        "answer_en": "Fourteen languages, including Arabic and English. The app follows your phone’s language, or you can choose one in Settings.",
+        "answer_ar": "أربع عشرة لغة، منها العربية والإنجليزية. يتبع التطبيق لغة هاتفك، أو تختار اللغة من الإعدادات."
+      }
+    ]
+  },
+  "sections": {
+    "cta_en": {
+      "label": "About Subul Technology",
+      "title": "Suwar is made by Subul Technology",
+      "subtitle": "We are a software company in Iraq that builds mobile apps, web platforms, business systems, AI and solar tools. Write to us with questions or ideas for Suwar.",
+      "site_label": "Visit subultech.top",
+      "primary_label": "Email us",
+      "secondary_label": "WhatsApp"
+    },
+    "cta_ar": {
+      "label": "عن سُبُل التكنولوجيا",
+      "title": "تطبيق صور من تطوير سُبُل التكنولوجيا",
+      "subtitle": "شركة برمجيات في العراق تبني تطبيقات الموبايل ومنصات الويب وأنظمة الأعمال وحلول الذكاء الاصطناعي وأدوات الطاقة الشمسية. راسلنا بأسئلتك وأفكارك عن التطبيق.",
+      "site_label": "زيارة subultech.top",
+      "primary_label": "راسلنا",
+      "secondary_label": "واتساب"
+    }
+  }
+}

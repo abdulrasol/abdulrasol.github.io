@@ -45,6 +45,7 @@ abdulrasol.github.io/
 │       ├── store-management.json
 │       ├── watt.json           ← Solar energy platform
 │       ├── rufoof.json         ← Inventory ledger on Google Sheets (web app)
+│       ├── suwar.json          ← Private photo gallery (Android app, APK on GitHub releases)
 │       └── sweep.json          ← Mac developer cleaner (Rust/Tauri)
 ├── templates/
 │   ├── base.html               ← Shared layout (header, footer, analytics)
@@ -203,9 +204,11 @@ data/*.json  →  build.py  →  templates/*.html  →  *.html
 | Key | Effect |
 |-----|--------|
 | `links.appStore` / `links.googlePlay` / `links.webApp` | Store buttons, JSON-LD `sameAs`/`downloadUrl`/`installUrl`; the App Store id also adds the Safari `apple-itunes-app` banner |
-| `order` | Position in the homepage product list and `llms.txt` (1 = first). Projects without it follow: featured first, then by id. Current: watt 1, baytraq 2, rufoof 3, meaad 4 |
+| `links.androidDownload` | "Download for Android" button for apps that are not on Google Play, e.g. a GitHub releases page; also JSON-LD `downloadUrl` when there is no store link |
+| `order` | Position in the homepage product list and `llms.txt` (1 = first). Projects without it follow: featured first, then by id. Current: watt 1, baytraq 2, rufoof 3, meaad 4, suwar 5 |
 | `showcase` | Gives the product a large row in the homepage products section (`templates/index.html`, `.work` styles in `brand.css`). See `watt.json` (phones), `rufoof.json` (desktop) and `baytraq.json` (logo only). Products without it go to the compact "More products" list |
 | `screenshots.layout: "desktop"` | Shows wide app screenshots in a grid instead of phone frames. Optional: `mobile_en/_ar` (small phone shot in the hero), `captions_en/_ar`, `note_en/_ar`; use `items_en/_ar` for per-language images |
+| `hero.trust_line: false` | Hides the three fixed chips under the hero ("Built around real operating workflows"...), for apps they do not describe |
 | `links.privacy` / `links.terms` | Footer links to the company-wide policy pages, for products without their own `privacy` / `terms` content |
 | `application_category` | schema.org category, e.g. `UtilitiesApplication` (default) |
 | `is_free: true` | Adds a free `Offer` to JSON-LD. Omit for paid products |

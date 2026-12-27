@@ -218,6 +218,8 @@ def build_structured_data(localized, project, site, page_path, lang, include_faq
     if store_links:
         app["sameAs"] = store_links
         app["downloadUrl"] = links.get("googlePlay") or links.get("appStore") or links.get("webApp")
+    if links.get("androidDownload"):
+        app.setdefault("downloadUrl", links["androidDownload"])
     if links.get("webApp"):
         app["installUrl"] = links["webApp"]
     if features:

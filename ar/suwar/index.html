@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>صور — معرض صور خاص يعمل بالذكاء الاصطناعي</title>
+  <meta name="description" content="معرض يجمع صورك حسب الأشخاص، ويتعرف على الأشياء، ويجد الصور المكررة. الفحص يتم داخل هاتفك ولا تُرفع صورك إلى أي مكان.">
+  <meta name="keywords" content="صور, معرض صور, معرض صور خاص, تجميع الصور حسب الأشخاص, البحث في الصور, حذف الصور المكررة, معرض بدون إنترنت, تطبيق أندرويد">
+  <meta name="author" content="Subul Technology">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#d13a22">
+
+  <!-- Google Search Console -->
+  <meta name="google-site-verification" content="rvBAu6HPtfV0ypH5plfLbjAOuoH7SMRunhDn9VS3CWg">
+
+  <!-- Canonical & Alternate Languages -->
+  <link rel="canonical" href="https://subultech.top/ar/suwar/">
+  <link rel="alternate" hreflang="en" href="https://subultech.top/suwar/">
+  <link rel="alternate" hreflang="ar" href="https://subultech.top/ar/suwar/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="صور — معرض صور خاص يعمل بالذكاء الاصطناعي">
+  <meta property="og:description" content="معرض يجمع صورك حسب الأشخاص، ويتعرف على الأشياء، ويجد الصور المكررة. الفحص يتم داخل هاتفك ولا تُرفع صورك إلى أي مكان.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://subultech.top/ar/suwar/">
+  <meta property="og:image" content="https://subultech.top/assets/suwar/logo.png">
+  <meta property="og:locale" content="ar_AR">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="صور — معرض صور خاص يعمل بالذكاء الاصطناعي">
+  <meta name="twitter:description" content="معرض يجمع صورك حسب الأشخاص، ويتعرف على الأشياء، ويجد الصور المكررة. الفحص يتم داخل هاتفك ولا تُرفع صورك إلى أي مكان.">
+  <meta name="twitter:image" content="https://subultech.top/assets/suwar/logo.png">
+
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/suwar/logo.png">
+  <link rel="apple-touch-icon" href="/assets/suwar/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Project Colors -->
+  <style>
+    :root {
+      --project-primary: #d13a22;
+      --project-secondary: #3b2a52;
+    }
+  </style>
+
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('portfolio_theme');
+      document.documentElement.dataset.theme = savedTheme === 'dark' || savedTheme === 'light'
+        ? savedTheme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch { /* System theme is applied by the main script. */ }
+  </script>
+  <!-- Styles -->
+  <link rel="stylesheet" href="/static/css/project.css">
+  <link rel="stylesheet" href="/static/css/brand.css?v=4">
+
+<script data-goatcounter="https://abdulrasol.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+  <!-- JSON-LD Structured Data (built in build-project.py: app, web app, organization, FAQ) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://subultech.top/#organization",
+      "name": "Subul Technology",
+      "url": "https://subultech.top/",
+      "logo": "https://subultech.top/logo.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://subultech.top/suwar/#app",
+      "name": "صور",
+      "alternateName": [
+        "Suwar"
+      ],
+      "description": "معرض يجمع صورك حسب الأشخاص، ويتعرف على الأشياء، ويجد الصور المكررة. الفحص يتم داخل هاتفك ولا تُرفع صورك إلى أي مكان.",
+      "url": "https://subultech.top/suwar/",
+      "image": "https://subultech.top/assets/suwar/logo.png",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "ar",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://subultech.top/#organization"
+      },
+      "author": {
+        "@id": "https://subultech.top/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "downloadUrl": "https://github.com/abdulrasol/suwar/releases/latest",
+      "featureList": [
+        "صور كل شخص معاً",
+        "بحث دقيق",
+        "الأشياء محددة على الصورة",
+        "إخفاء وجه",
+        "المكرر والمتشابه",
+        "النقل إلى قرص خارجي",
+        "استثناء مجلدات",
+        "الخريطة والتفاصيل والإحصاءات",
+        "الفحص داخل الهاتف",
+        "مشاركة بلا بيانات مخفية",
+        "قفل التطبيق",
+        "انقل الأشخاص إلى هاتفك الآخر"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://subultech.top/ar/suwar/#faq",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل تُرفع صوري إلى أي مكان؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. الصور والوجوه والأسماء تبقى في هاتفك. وإذا شغّلت الخريطة، تعرف خوادم الخرائط المنطقة التي تنظر إليها، لا صورك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف أثبّته على الأندرويد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "التطبيق غير متوفر على Google Play حالياً. افتح صفحة التنزيل واختر الملف suwar-VERSION.apk. الهواتف القديمة 32 بت تحتاج الملف المنتهي بـ -old-phones.apk. وسيطلب منك أندرويد السماح بالتثبيت من المتصفح."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل توجد نسخة للآيفون؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "هي قيد التطوير، وليست على App Store بعد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما اللغات التي يدعمها؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "أربع عشرة لغة، منها العربية والإنجليزية. يتبع التطبيق لغة هاتفك، أو تختار اللغة من الإعدادات."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-lang="ar" class="product-site project-suwar">
+  <a class="skip-link" href="#main-content">انتقل إلى المحتوى</a>
+
+  <!-- Header -->
+  <header class="project-header" id="project-header">
+    <div class="container header-inner">
+      <a href="/ar/suwar/" class="brand">
+        <img src="/assets/suwar/logo.png" alt="صور logo">
+        <span>صور</span>
+      </a>
+
+      <a href="/ar/" class="back-link desktop-back parent-brand">
+        <img src="/static/images/brand/symbol-teal.svg" alt="" width="24" height="28">
+        <i class="fas fa-arrow-right"></i>
+        من سُبُل التكنولوجيا
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="تبديل المظهر">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="/suwar/" class="lang-toggle" data-lang-switch aria-label="Switch to English">
+          <i class="fas fa-globe"></i>
+          <span>English</span>
+        </a>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-nav">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="/ar/">العودة للمعرض →</a>
+      <a href="/ar/suwar/">الرئيسية</a>
+<a href="#features">الميزات</a><a href="#screenshots">اللقطات</a><a href="/privacy/">سياسة الخصوصية</a><a href="/term/">شروط الخدمة</a>      <a href="/suwar/" data-lang-switch>English</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-orb hero-orb-primary"></div>
+    <div class="hero-orb hero-orb-secondary"></div>
+  </div>
+
+  <div class="container hero-content">
+    <div class="hero-text">
+      <div class="hero-badge reveal">مجاني، بلا حساب ولا إعلانات</div>
+
+      <img src="/assets/suwar/logo.png" alt="صور" class="hero-logo reveal">
+      <h1 class="hero-title reveal">جِد أي صورة حسب من فيها</h1>
+      <p class="hero-subtitle reveal">يفحص تطبيق صور صورك داخل الهاتف نفسه، فيجمعها حسب الأشخاص، ويتعرف على الأشياء، ويجد النسخ التي يمكنك حذفها، دون رفع أي شيء.</p>
+
+      <div class="hero-actions reveal">
+        <a href="https://github.com/abdulrasol/suwar/releases/latest"
+           data-goatcounter-click="project-android-download-suwar"
+           class="btn btn-primary"
+           target="_blank"
+           rel="noopener">
+          <i class="fab fa-android"></i>
+          تنزيل لأجهزة أندرويد
+        </a>
+      </div>
+
+      <div class="platforms reveal">
+        <span class="platform-badge">Android</span>
+      </div>
+
+
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="hero-device-stack">
+        <div class="device device-back">
+          <img src="/assets/suwar/screenshots/ar-photos.webp" alt="صور screenshot">
+        </div>
+        <div class="device device-front">
+          <img src="/assets/suwar/screenshots/ar-people.webp" alt="صور screenshot">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="section features" id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">المزايا</span>
+      <h2 class="section-title">ماذا يقدّم لك تطبيق صور</h2>
+    </div>
+
+      <div class="feature-group reveal">
+<h3 class="feature-group-title">الأشخاص والبحث</h3>        <div class="features-grid">
+          <article class="feature-card">
+<h3>صور كل شخص معاً</h3><p>يجد التطبيق الوجوه ويجمع صور كل شخص معاً. أنت تضيف الاسم، وتختار الصورة الرئيسية، وتدمج الوجوه أو تصحّحها.</p>          </article>
+          <article class="feature-card">
+<h3>بحث دقيق</h3><p>ابحث عن شخص، أو عدة أشخاص معاً، أو هذا الشخص وحده، أو صور بلا أشخاص. وصفِّ حسب الأشياء، أو حسب الكاميرا ولقطات الشاشة والتنزيلات.</p>          </article>
+          <article class="feature-card">
+<h3>الأشياء محددة على الصورة</h3><p>اضغط على أي شيء تعرّف عليه التطبيق لترى مكانه في الصورة. وإن أخطأ، غيّر اسمه أو احذفه.</p>          </article>
+          <article class="feature-card">
+<h3>إخفاء وجه</h3><p>لا حاجة لملف لكل عابر ظهر في صورتك. أخفِه فيختفي من صفحة الأشخاص.</p>          </article>
+        </div>
+      </div>
+      <div class="feature-group reveal">
+<h3 class="feature-group-title">مكتبة مرتّبة</h3>        <div class="features-grid">
+          <article class="feature-card">
+<h3>المكرر والمتشابه</h3><p>شاهد الصور المكررة واللقطات المتقاربة جنباً إلى جنب، ثم احذف ما لا تريده.</p>          </article>
+          <article class="feature-card">
+<h3>النقل إلى قرص خارجي</h3><p>انقل الصور التي تختارها إلى قرص USB. تُفحص كل نسخة قبل حذف الأصل من الهاتف.</p>          </article>
+          <article class="feature-card">
+<h3>استثناء مجلدات</h3><p>أطفئ أي مجلد، فتبقى صوره في هاتفك دون أن تظهر في التطبيق أو تُفحص.</p>          </article>
+          <article class="feature-card">
+<h3>الخريطة والتفاصيل والإحصاءات</h3><p>اعرف أين التُقطت الصور، وبأي كاميرا وعدسة، وماذا تحتوي مكتبتك.</p>          </article>
+        </div>
+      </div>
+      <div class="feature-group reveal">
+<h3 class="feature-group-title">الخصوصية أولاً</h3>        <div class="features-grid">
+          <article class="feature-card">
+<h3>الفحص داخل الهاتف</h3><p>نماذج الذكاء الاصطناعي موجودة داخل التطبيق. الخريطة وحدها تستخدم الإنترنت، وتبقى مغلقة حتى تشغّلها.</p>          </article>
+          <article class="feature-card">
+<h3>مشاركة بلا بيانات مخفية</h3><p>عند المشاركة يزيل التطبيق الموقع والوقت وبيانات الجهاز من الصورة، إلا إذا اخترت إبقاءها.</p>          </article>
+          <article class="feature-card">
+<h3>قفل التطبيق</h3><p>افتح التطبيق ببصمتك أو وجهك أو رمز الهاتف.</p>          </article>
+          <article class="feature-card">
+<h3>انقل الأشخاص إلى هاتفك الآخر</h3><p>احفظ الأسماء والوجوه في ملف مقفول بكلمة مرورك، ثم ادمجه على هاتف آخر.</p>          </article>
+        </div>
+      </div>
+  </div>
+</section>
+
+
+<section class="section screenshots-section" id="screenshots">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">استعراض</span>
+      <h2 class="section-title">من داخل تطبيق صور</h2>
+<p class="section-subtitle">صور وأسماء للعرض فقط.</p>    </div>
+    <div class="screenshots-scroll">
+      <div class="screenshot-item reveal">
+        <div class="phone-frame">
+          <div class="phone-content">
+            <img src="/assets/suwar/screenshots/ar-photos.webp" alt="صور screenshot" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="screenshot-item reveal">
+        <div class="phone-frame">
+          <div class="phone-content">
+            <img src="/assets/suwar/screenshots/ar-people.webp" alt="صور screenshot" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="screenshot-item reveal">
+        <div class="phone-frame">
+          <div class="phone-content">
+            <img src="/assets/suwar/screenshots/ar-search.webp" alt="صور screenshot" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="screenshot-item reveal">
+        <div class="phone-frame">
+          <div class="phone-content">
+            <img src="/assets/suwar/screenshots/ar-faces.webp" alt="صور screenshot" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="screenshot-item reveal">
+        <div class="phone-frame">
+          <div class="phone-content">
+            <img src="/assets/suwar/screenshots/ar-info.webp" alt="صور screenshot" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="section faq-section" id="faq">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">الأسئلة الشائعة</span>
+      <h2 class="section-title">الأسئلة الشائعة</h2>
+    </div>
+
+    <div class="faq-grid">
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>هل تُرفع صوري إلى أي مكان؟</span>
+        </h3>
+        <p class="faq-answer">لا. الصور والوجوه والأسماء تبقى في هاتفك. وإذا شغّلت الخريطة، تعرف خوادم الخرائط المنطقة التي تنظر إليها، لا صورك.</p>
+      </article>
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>كيف أثبّته على الأندرويد؟</span>
+        </h3>
+        <p class="faq-answer">التطبيق غير متوفر على Google Play حالياً. افتح صفحة التنزيل واختر الملف suwar-VERSION.apk. الهواتف القديمة 32 بت تحتاج الملف المنتهي بـ -old-phones.apk. وسيطلب منك أندرويد السماح بالتثبيت من المتصفح.</p>
+      </article>
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>هل توجد نسخة للآيفون؟</span>
+        </h3>
+        <p class="faq-answer">هي قيد التطوير، وليست على App Store بعد.</p>
+      </article>
+      <article class="faq-card reveal">
+        <h3 class="faq-question">
+          <i class="fas fa-circle-question"></i>
+          <span>ما اللغات التي يدعمها؟</span>
+        </h3>
+        <p class="faq-answer">أربع عشرة لغة، منها العربية والإنجليزية. يتبع التطبيق لغة هاتفك، أو تختار اللغة من الإعدادات.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section project-cta-section" id="project-cta">
+  <div class="container">
+    <div class="project-cta-card reveal">
+<span class="section-eyebrow">عن سُبُل التكنولوجيا</span><h2 class="section-title">تطبيق صور من تطوير سُبُل التكنولوجيا</h2><p class="section-subtitle">شركة برمجيات في العراق تبني تطبيقات الموبايل ومنصات الويب وأنظمة الأعمال وحلول الذكاء الاصطناعي وأدوات الطاقة الشمسية. راسلنا بأسئلتك وأفكارك عن التطبيق.</p>
+      <div class="hero-actions">
+        <a href="/ar/" class="btn btn-primary">
+          <i class="fas fa-globe"></i>
+          زيارة subultech.top
+        </a>
+        <a href="mailto:info@subultech.top" class="btn btn-secondary">
+          <i class="fas fa-envelope"></i>
+          راسلنا
+        </a>
+        <a href="https://wa.me/9647813639721?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B3%D9%8F%D8%A8%D9%8F%D9%84%20%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%D8%8C%20%D8%B2%D8%B1%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A3%D9%88%20%D9%85%D9%86%D8%AA%D8%AC%20%D8%A3%D9%88%20%D8%B4%D8%B1%D8%A7%D9%83%D8%A9." class="btn btn-secondary" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          واتساب
+        </a>
+        <a href="/ar/team/abdulrasol/" class="btn btn-secondary">
+          <i class="fas fa-user-tie"></i>
+          عرض ملف المؤسس
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="project-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/ar/suwar/" class="brand">
+          <img src="/assets/suwar/logo.png" alt="صور" width="36" height="36">
+          <span>صور</span>
+        </a>
+        <p>صورك، مرتّبة حسب من فيها</p>
+        <a class="parent-brand" href="/ar/"><img src="/static/images/brand/symbol-teal.svg" alt="" width="22" height="26">أحد منتجات سُبُل التكنولوجيا</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>قانوني</h4>
+<a href="/privacy/">سياسة الخصوصية</a><a href="/term/">شروط الخدمة</a>      </div>
+
+      <div class="footer-contact">
+        <h4>تواصل</h4>
+        <a href="mailto:info@subultech.top"><i class="fas fa-envelope"></i> info@subultech.top</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 صور. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/9647813639721?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B3%D9%8F%D8%A8%D9%8F%D9%84%20%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%D8%8C%20%D8%B2%D8%B1%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A3%D9%88%20%D9%85%D9%86%D8%AA%D8%AC%20%D8%A3%D9%88%20%D8%B4%D8%B1%D8%A7%D9%83%D8%A9."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener"
+     aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="/static/js/project.js"></script>
+</body>
+</html>

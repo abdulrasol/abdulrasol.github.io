@@ -151,6 +151,9 @@
   {% if project.links.googlePlay %}
   <a href="{{ project.links.googlePlay }}" data-goatcounter-click="google-play-{{ project.id }}" target="_blank" rel="noopener">Google Play</a>
   {% endif %}
+  {% if project.links.androidDownload %}
+  <a href="{{ project.links.androidDownload }}" data-goatcounter-click="android-download-{{ project.id }}" target="_blank" rel="noopener">{{ 'Download for Android' if lang == 'en' else 'تنزيل لأندرويد' }}</a>
+  {% endif %}
   {% if project.links.github %}
   <a href="{{ project.links.github }}" data-goatcounter-click="github-{{ project.id }}" target="_blank" rel="noopener">GitHub</a>
   {% endif %}

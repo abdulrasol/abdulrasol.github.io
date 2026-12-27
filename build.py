@@ -121,6 +121,7 @@ def build_portfolio_project_list(project_jsons, manual_list):
                     "webApp": project["links"].get("webApp"),
                     "appStore": project["links"].get("appStore"),
                     "googlePlay": project["links"].get("googlePlay"),
+                    "androidDownload": project["links"].get("androidDownload"),
                     "download": f"/{project['id']}/download/" if project.get("download_page") else None,
                     "github": project["links"].get("github"),
                     "facebook": project["links"].get("facebook"),
